@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:19:33.471Z",
+ "updated": "2026-12-06T00:57:06.394Z",
  "categories": {
   "ia": {
    "label": "Intelligence artificielle",
@@ -21,6 +21,171 @@
  },
  "articles": [
   {
+   "id": "f9c8f6bb2c9b",
+   "cat": "ia",
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge",
+   "lang": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+   "date": "2026-12-05T22:46:47.000Z"
+  },
+  {
+   "id": "571935371825",
+   "cat": "ia",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWWRfdHhOaHdoNHNKUUJjTkVsM1dZTjFVQy13ZmVEc2xEZGhOaUtqdlBiNkdPSFZTbDMzN3J6VUt1QVJIVjZhdHREMVVqRHVqYmt2eEJVWVIxWmwtdURFS3BpNUxMeTVqUTFQeGtvYm5DY3FHMVhKNzgyLThtMXpiRTBVRGZXOFNiZVRwWE9jZ0Q5UHp6M3Izc0NLSFh0MlVndm5RbW9RUmVPdkRfNjZ6ZWdVWHRsY1k?oc=5",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T22:26:19.000Z"
+  },
+  {
+   "id": "f6e48755bfcc",
+   "cat": "ia",
+   "title": "Better AI Stock: Anthropic vs. Nvidia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzB1MTJKa1BPSnhQV0Y5ZDczTjdidW85aHE1RlpuLUY0T3Z6bWZwX181bTRLcUtNMHZHZU4yQW1SOG92RXZSNnlxcXd5dWRrRDlJS0JVNnR1d0NzajBXTUt0WjQwYktNdUhpdmpVLXp2MEh0M0JuY0tlM3dZY0xSbmtnVWNkUkZoUHhoWGUwRTN0aGhmd2o2Vw?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T21:30:02.000Z"
+  },
+  {
+   "id": "5e653e4d4a77",
+   "cat": "ia",
+   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOd1FFMmdaekFSTTdFZlNoR3drZXQxWW1QeVNjeS1rZ3pNdlFpRktGYm5UNHV1X05MLXNxTlNFWmZUMHNydGxGSFR4ckhYLWNOWnRnT1BmQjhpcHIwUG9WekVJTnd5SUlkSXdpLXF2elhDM05SNlhFT0hNUlhPOWZjT1R6ai03YVl5Zmktdno5RXBENW5rb1BoanFidktialdYR3Z5NzNjV0JkT0t6MEd6Mk56bUV3dnR3X2hpUmRIbHMtLUE1dTIyU0dyZVhjaTZ6OVYybVl6NU9PZHFVUEdWX0JzRGMzMXFzdjhTUkRzX05aWVcwc2R4NTBOMnM1T0FxRDF6SF9oNHlsdw?oc=5",
+   "source": "Idaho State Journal",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T21:25:25.000Z"
+  },
+  {
+   "id": "a5dd1a59face",
+   "cat": "ia",
+   "title": "Faut-il avoir peur des jouets gonflés à l'IA ?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmF6bVF4NnFnb1RidHZ3X1JJTG9MWHl2MFNORHBXUkJER3VRQ01XRVUzcnBVdUNFWkdUaHZoZHRGMGRSdTJTVDVORjk3QUh5MFdwYzJua2VOeEVFNkk3RnVkVTZJYWFSZWVCZjg0M0cxTHhuamVOc1dmTEQ4dDN0WDV2OFNXOFJHcmVOSXFrLWlocVM4SEp5MWl3X3FseXVuR3BXZg?oc=5",
+   "source": "TF1+",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T21:05:12.000Z"
+  },
+  {
+   "id": "03ab832ce195",
+   "cat": "ia",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T20:22:40.000Z"
+  },
+  {
+   "id": "85d26fbcc013",
+   "cat": "ia",
+   "title": "My open letter to Congress about AI | Bill Gates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+   "source": "Gates Notes",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T20:20:46.000Z"
+  },
+  {
+   "id": "1a1aa0b40942",
+   "cat": "ia",
+   "title": "Intelligence artificielle : Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate »",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbnhBV2p6Q04xejY5X1NpRkJ0WjFaSlFnejY3NXBwYW4xeWFScDhQM205R0I0Wm1tRnY0TC1zbTVqeG5DeldHOVRBUVNaRW9Hc2kyYjRSMkRYbzJiZzNRLU4zaTFFN3djWEpZZDJTYTdKd3ZzVFlVbk80cHh3MzlHY3BKVzNIdkdRclFydVVpaUJ1QXBwTEJKRUpuOTBhSkNwVEQtRGZtRGxQNWpkNDlCc3gxUVpTS2lfOTloMlMwdDZFZkk3MktuQW05cHRaMnFTMnZjOFlLN3M4c1dCMWlCSnI3RnR6TWc3a3B4VVhjTHhxdkROQkJJNUlkcHZDVHo4RG9nV3J6ZFJoVFY5ZGtiZnhuQ25YaE1KdmF2Y3VLOWdyNnhGVS1rb0JqeUZValRkTk1kR1pvNDJacXdaeGw4?oc=5",
+   "source": "Sud Ouest",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T20:14:03.000Z"
+  },
+  {
+   "id": "aa094c677227",
+   "cat": "ia",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "lang": "en",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "date": "2026-12-05T19:49:32.000Z"
+  },
+  {
+   "id": "1a06409f04f1",
+   "cat": "ia",
+   "title": "Why we’re putting AI front and center",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeWxnVEZSUnh6LW1nZlNvV3VTWEZJSFN1NGNpQWotUHhiRXN3U1VWYlI1Yk1oQm1odWFhRy1nZjUyelYzQ0NhZThPX3pNSU1hX1dFM0xPeUhwanBJWTBfS1Y0NzJDTFhudTdmeGNTaGdTQjhfYUc5ZWU5STJaemY1dTdqelkxNXM?oc=5",
+   "source": "AFRO News",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T19:19:16.000Z"
+  },
+  {
+   "id": "b0438ced78e2",
+   "cat": "ia",
+   "title": "AI and the Promise of Organized Knowledge",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBX0hZdUdDVlFRWnBka3BncVZfM29NNkhEN0JrMTVoOXFnZXRQTVdBY1NVMl8za051cmdRRnJocDJ1dW9NRkRVcGNBUjA1c0pzUFY0NS1FMkhCMGZ2VzFnUE9iQWlwbW92a3psMU9fLXhMQWFjaWo4MDRBQkFBQQ?oc=5",
+   "source": "Issues in Science and Technology",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T19:04:38.000Z"
+  },
+  {
+   "id": "ad0bab3d154f",
+   "cat": "ia",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T18:51:03.000Z"
+  },
+  {
+   "id": "95c5943a46e6",
+   "cat": "ia",
+   "title": "France : le ministère de la Justice accélère le déploiement de l'intelligence artificielle dans les juridictions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc200bm9wZ2k5bjZSVjkwSEZtcHZmLWF2Z2pxYXU3Q1NzU1pZQ1I3ajZvTlV2dkVza2hBNDFSdV9zZlZhMWozT01iV09RYTlLTDFLc3poZjZSdmlWMU4xSFMtQ0hLQWV1R0hpT2ZCM1c3Q2dsb1VtLUdCelUzRExMSjdEREZtcU52ZGxqb2VsT1FmS1lIR3VHLXdGQkRZQzN4OWNKYnJ1LXNHTWpxTVF5RDBPbnRLNmpxekRveUx4ZS1BbDNoUzlaUnFZN0ZsWldhcW5PclB4RlNFQzAwQzNfZXRsaXNQVV9mSURXcEd1RTlmRnQyVldpaUdWcmRod2N4bFE?oc=5",
+   "source": "Anadolu Ajansı",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T17:44:42.000Z"
+  },
+  {
+   "id": "8925283b2a21",
+   "cat": "ia",
+   "title": "Jensen Huang does not recall",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+   "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T16:45:11.000Z"
+  },
+  {
+   "id": "69940c086d15",
+   "cat": "ia",
+   "title": "Panique sur les cryptomonnaies : et si l’intelligence artificielle devenait assez puissante pour briser leur défense ?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOM3V0S21mV2dEME1MMkEyWXpBZjhLdkpsSjFlMDFwVWlveWNubW9iZ2hYZlRXbGJBLTVlaFhvaURCUnBCSUxkNkdvX1pOOFhDeHREcXRlT0xqX1RQYWw0OU9mcEdKUC1ROFQ2cEZfZjA2Y1l4Mjg4RTFiOEM3LW5BTDF3ak04SmZ1SEs3clduVVhPTm9SUFZ1djVtam92QjZXbGwwbGVqLS1KVGtsaGk2THAwMnRVcENqdjdqdEozU25HSzNjUlNfTE0tdEFMSnRENmN0eWhxVm56VlRPczFMNHg3VTZXazBTLWxCMjZlWkVXWWZlS3RscTNNTDU1eEE3MDc4ZjZwQk5UY3BManJjNjdNYVB6TkwzOXpfT1UzT19TcnFfUDlSVw?oc=5",
+   "source": "Ouest-France",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T16:25:54.000Z"
+  },
+  {
    "id": "3d3ca8fd03a3",
    "cat": "ia",
    "title": "Masculinisme, populisme, intelligence artificielle : et si Nietzsche avait encore tout à nous apprendre ?",
@@ -28,6 +193,17 @@
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdFdYR3EyYjlPRkYzWWZmZW9xYXVOMTdZMzVFR0VTRS14Yk9nZmlRVHBGZGxRbUNyVUR6VUJkSS1PcTZtV3FlcW1MOGp4Z0lOd1pmUzlkRWw3dl8yNnhJdGhMT19CUWwtWWdUUVVpWG16U0dEeDRIdHJiRkdRZzAwVVNDd2ZjOXdBbTBDMXJreDFMcDA0dFN3RGFhWkxzaFFsQ3Y1RmVCQmJLOWk4dW9zb2ZHX2xvZENOeWRLRFFCa2kwTC0tWWlPWm56SzBWUGdGV25KREhxOFZseWF0eDhITTdZdUdXU19OY2ktMC1QUQ?oc=5",
    "source": "Le Point",
    "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T16:00:00.000Z"
+  },
+  {
+   "id": "0059099e1a28",
+   "cat": "ia",
+   "title": "Artificial intelligence fears cannot be ignored",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nWi1mX25tcFQwMjkwbFI3U0t5Qlh1OTlyWHloZkZOSHRfRURPb2dvdmI3TmxOdEhYVE9GQnNkSkZhb2YwcFlrSktYRmdyZ0dub19hOURLRlRqRUEzLXg1VzlBVGpEdm0zSFFsSkRicWZLNnJveVM4dXByM1ZKQkk?oc=5",
+   "source": "Taipei Times",
+   "lang": "en",
    "image": "",
    "date": "2026-12-05T16:00:00.000Z"
   },
@@ -43,17 +219,6 @@
    "date": "2026-12-05T15:52:51.000Z"
   },
   {
-   "id": "5f3842bf0648",
-   "cat": "ia",
-   "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04?oc=5",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T15:04:27.000Z"
-  },
-  {
    "id": "84099a80f39a",
    "cat": "ia",
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -65,59 +230,15 @@
    "date": "2026-12-05T15:00:00.000Z"
   },
   {
-   "id": "0106c826b93b",
-   "cat": "ia",
-   "title": "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNSjhuaDYyTF80bTgydDNva1J2UUFVU3pKM1l2T3pxelZtRURCRFozNDVERzBLeFg5VEVtdXhEYUhPUXVSQUVrNFlWUGNXWGRYdFB3Qi1IWkY0T0JQLVZaSzZjMmRGMTVrVmdfNy1jLWhGUURMcWJaMmNYNlM?oc=5",
-   "source": "CBS News",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T14:23:34.000Z"
-  },
-  {
    "id": "89f7d01b6e27",
    "cat": "ia",
-   "title": "Intelligence artificielle : le Royaume-Uni veut imposer un pacte mondial pour éviter de perdre le contrôle",
+   "title": "Intelligence artificielle : le pari du Royaume-Uni pour convaincre Washington et Pékin de fixer des garde-fous",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRjFMZ194c0EtUXVBd3hCXzdIQzFJdlJJdFNPbG40NTk1cFl6bDVNZEwzVnJDZkpINXFLUXVVMngzT0EtSzY5T19EQ3lKZHIxeWVDWTlRRjVHdElVcDIxN1pId25UdENjZG9ZSXg2OW8xa1Z5ejRZNDFsTWctYTdDUG4yd1FrMXB0bUhrbkl4S3BsVWF4YWhWS0NSZHFLRXpNQTIyMEVzWm9oc2dJNmxyQU0yQk1kakpFeDFFVS1Ra1lJZ2I2THBtTkw4NUdiV3pzX0FCSW02U1FtV3FvMUtET0pNd0Q1NmF3RE5BX1FnYk8zOXJJUTBwbjJn?oc=5",
    "source": "L'Express",
    "lang": "fr",
    "image": "",
    "date": "2026-12-05T14:17:01.000Z"
-  },
-  {
-   "id": "95abbdca1175",
-   "cat": "ia",
-   "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-   "source": "Reuters",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T14:03:48.000Z"
-  },
-  {
-   "id": "3878043c0030",
-   "cat": "ia",
-   "title": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5",
-   "source": "DW.com",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T13:48:12.000Z"
-  },
-  {
-   "id": "42be43df47cb",
-   "cat": "ia",
-   "title": "Fact-checking Nvidia CEO Jensen Huang's comments about the company’s AI chips going to China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWVURTZfd2JSTmZLZHR1dGFfY3BCcVp0ZkUtdm04QkdrRnJoTVJDMTU3T1hHTFlvYzliQ1pab1VyM2NJMVhlZDcxbGtXN3pSWHZaUVk3cHRCei1jZV8wTG5DT0x4T2FicTl1Y0tfMFFXWnQwUWR5T1pmYnJnT0h3dTJXQnRoX005WVlvZ3ptTEZpWmIzdFRFWg?oc=5",
-   "source": "WRAL",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T13:31:43.000Z"
   },
   {
    "id": "63c990ee3ae3",
@@ -139,7 +260,7 @@
    "source": "Nautilus | Science Connected",
    "lang": "en",
    "image": "",
-   "date": "2026-12-05T13:01:39.000Z"
+   "date": "2026-12-05T13:04:21.000Z"
   },
   {
    "id": "e80891188e61",
@@ -153,26 +274,15 @@
    "date": "2026-12-05T12:38:42.000Z"
   },
   {
-   "id": "2997aa50df92",
-   "cat": "ia",
-   "title": "L’intelligence artificielle s’invite dans le quotidien des Varois, et ce n’est que le début",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkhPenlKSTM5NlRVdlk2WnZRSmkyeGsxaUdMWTh5SER3ZzFxNkNLUnBYc3NXdFN0aGc5NnFaQ1d2S09iTi1ES01ZTTdfTF83RENGcWV1UnZvbEdseVJmNEFQTmlYdlJLZG13XzVDNklLSkNSQ0haZHRxOXFYejMwVnh4WlV6a1RXaUM0SFFxd2pLOFMwbGs3R3NYbmZicWR2eHJzRWJzbXJFdG1WQUMyWQ?oc=5",
-   "source": "Var Actu",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T12:17:00.000Z"
-  },
-  {
-   "id": "ecee8d84af52",
+   "id": "3dfb95e82cd9",
    "cat": "ia",
    "title": "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3pxZDgtWkhXT24zR3dmdFFFNDQ0T1RLUEVpMmpGOE1DeDlFRS1lODRjMnNLdjVGVHpJM2ZCcGFTTWoxQjVqNE1tOVFZS1h3SGlJcjhJSFlITDFOMnZMOTNZLXNqTjZFZm9NSVdpODZHMjNGbjlQaU42ZDlpUzNyOThjUGlYa2hiS0xRNjU5TklvZFlYaFV0dWFMZ3hmNHIyN2JNeEdKV3FuNk40U0R6QkVIamlpZDYyamY0RmxiX0RtU0FGTGlRZWl0V19TeDha?oc=5",
-   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2p4VGZaM0dTNjNpNTZlcDkzZnkwOG4tWmdSc2pFOHQyOTZ0WllVaHlkMF9LektQYmVWcVNZZ1pUNGZPTGw5LWhGUTdocXI1aW95MzZ3QkkwQ3RXZ0JTWG5nNGVCOFJOUXJJYVlJamNGOWRfaVBHcjBPaDZ5NHBEY3lmNFpORlRHRl83bThFblZsdE0?oc=5",
+   "source": "Yahoo Finance",
    "lang": "en",
    "image": "",
-   "date": "2026-12-05T12:15:02.000Z"
+   "date": "2026-12-05T12:35:02.000Z"
   },
   {
    "id": "da1ed3ad0c1c",
@@ -186,50 +296,6 @@
    "date": "2026-12-05T12:00:03.000Z"
   },
   {
-   "id": "e6fa22177e85",
-   "cat": "ia",
-   "title": "Faut-il craindre l’intelligence artificielle ? La cheffe du MI6 prévoit « une période de perturbations cyber importantes et complexes »",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNkxKVDMzVU1NZy14cDh4U2hTQmoxVmw0cE1EbHhRaF9GNnMtU0NpR2JrNDU2cUZ3UnJHT3hwVTdjR1c3M0FLdnp5YjVialI4cGkzZ2xXT29LUXptMi1qMkQ1V0U1dDFnNnAxdXU3bTFCZ3daV1RVbHh3Z0RMVWMweDJUdElSNXlqQ0o1UmtWNWxVSWhLTU5CZVR5ZklKdzhqYUhjSFNMX25PdDhuZ1VGdnMzYU03Sy03YmVCOHUwbnBsV29BSzBxSE91NGthTUlQU1dDbkx4T0l2OENZQWtfWnl3NG4?oc=5",
-   "source": "RTL Info",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T11:57:09.000Z"
-  },
-  {
-   "id": "bdf53837b505",
-   "cat": "ia",
-   "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDNjcHFqQTZMRW5BM2ZpZ01yby01aXdGTmZaelhrSV9IZzVyOHpYVGZxV1RCTlV3U1dwM3hlX19pX3FpRlB5OTdFLXpjZlAybXhHc1hyaDFXbWoweHdNQ2QxVUpYZWM0QjlyRzd0V1BrTmtSVmh4eEs2TnhhV3pJbC1tRVpFbGpUNWtxVEl3V1RIdWxfS3FIa3lvQlE?oc=5",
-   "source": "The Guardian",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T11:28:00.000Z"
-  },
-  {
-   "id": "85d26fbcc013",
-   "cat": "ia",
-   "title": "My open letter to Congress about AI | Bill Gates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-   "source": "Gates Notes",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T11:16:37.000Z"
-  },
-  {
-   "id": "8a01cd5a9fe5",
-   "cat": "ia",
-   "title": "\"Nous voulons gagner cette course\" : Airbus au cœur de l'offensive européenne sur l'intelligence artificielle",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWXBmMWwyZFp6UVlNM20wODJ6c3NvQV9ZSVVULXl4ZjcweWZScHhXZDYwaV9mMVBqSUUxZ3BqM3NVMWF3c0RTSFdqUDZtckQwc29RU3NFZTE4MEVNc0ZhcDJjcjRzUG9XcnRaa2t6Sy0yYllJWF9QN3RwM1B4RUdGM0tvVDlTSG0wZXIzbkd6Y21WanV0UjUxUU5rM3c1U0lhY0VURjVGdEk4ZkpSUW9JWHVtM1F2VDRNeGd3cFNra0JBTy1Ya1ZMUDR2SGxibEU0ZnVIN0Y3dlJGMTRYRG80ajhaU1VLUkpNejZVc1VPUnVicWlGQTdRTFBvTktTeXlMWkNCY2hpd0JuenFWZG9KX1k1UUxpNlJY?oc=5",
-   "source": "France 3 Régions",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T11:00:02.000Z"
-  },
-  {
    "id": "6e9648277e9b",
    "cat": "ia",
    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
@@ -239,17 +305,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-05T10:59:40.000Z"
-  },
-  {
-   "id": "e2a7f385df1e",
-   "cat": "ia",
-   "title": "Fact-Checking Trump’s Statements on A.I.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
-   "source": "The New York Times",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T10:02:30.000Z"
   },
   {
    "id": "538edbca35ee",
@@ -296,6 +351,17 @@
    "date": "2026-12-05T09:15:04.000Z"
   },
   {
+   "id": "819f28e69b8a",
+   "cat": "ia",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T09:00:00.000Z"
+  },
+  {
    "id": "d956203b6db2",
    "cat": "ia",
    "title": "IA : les jeunes découvrent l'impact de l'intelligence artificielle sur de nombreux métiers, à Châteaubriant",
@@ -307,17 +373,6 @@
    "date": "2026-12-05T08:37:13.000Z"
   },
   {
-   "id": "c261ea52ace2",
-   "cat": "ia",
-   "title": "The AI bubble: where the trillions of dollars go",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oajFXZUV1RFNqRlcyV1NpOFp3VXRyaXU5WFhqb0UzOHJrdFZxblVzUHVPU0dKY1gwSlI0TVZlVndveEl4YURzQzdOWG5EN0E4R3N2MXV1d0ZTYzhjbUQ4a3BrcTUwc21HQUlwUE1VelVueXFkbEFBRG54Zmw?oc=5",
-   "source": "The Week",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T08:00:00.000Z"
-  },
-  {
    "id": "d90428eb8ab7",
    "cat": "ia",
    "title": "Absences de preuves, utilisation de l’IA : Anne-Isabelle Tollet a-t-elle bidonné son livre sur son marathon en Corée du Nord",
@@ -326,7 +381,7 @@
    "source": "Libération",
    "lang": "fr",
    "image": "",
-   "date": "2026-12-05T07:00:00.000Z"
+   "date": "2026-12-05T07:03:46.000Z"
   },
   {
    "id": "308d09d8f1c7",
@@ -428,17 +483,6 @@
    "date": "2026-12-04T22:07:35.000Z"
   },
   {
-   "id": "4d811cd1a04a",
-   "cat": "ia",
-   "title": "Journée d'études \"Intelligence artificielle et soutien des armées\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUtqUDE4alZEOGdCU3ZDMGNFdlAzdjVYLTJmaFpibjdnRmtyeTlvWUVVYXo5SXItSjdMMnpPWDkzMmlLRVdZNjJCZlZRWE85NlB5YXVaaFBBMFVxZVl5WUU1NGhYVllDc2FSRS1BLWVTTXJDb29hcm5MNXl0WWZVSDFvdm91QWhDaEVSSG9JaWk4cmluWHVBYkVKdFV3Ymx1Qi0xeVB5QnRoZw?oc=5",
-   "source": "Ministère des Armées",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-04T21:10:48.000Z"
-  },
-  {
    "id": "a37aed59ac67",
    "cat": "ia",
    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
@@ -448,17 +492,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-04T21:02:42.000Z"
-  },
-  {
-   "id": "f49cb1d3f368",
-   "cat": "ia",
-   "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb3dmSVJtVjluSzVpc1BLTHFFV190WFNXMTR1dktpTGVfMF9BbnZHZTFrNzI0Tno1THgya1ZaeWVnWmFYejVZNDc4MkZMQS1ZOEdiZDBGQi1MVlVqdVl2WFFUOUg2aW5MeEtuSGc4ckdFaGFQUU1pYmd3Zi1GMy1OS3BFaXhOaTYtWDIzZTQzWm5nYWVENXVrN1dfdkZXZEcxWHFpVHE3VjVOdmFsMUdYbGUxVUJYaFgwQ0trak9oZ2Z2TUJFaE9wbFNyUDVsM1I2RmdkSHFhOEFya0VOT0p4UHhUSWhiY2FKVXZSWTJB?oc=5",
-   "source": "Georgetown University",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-04T20:23:21.000Z"
   },
   {
    "id": "b8ef15878878",
@@ -648,37 +681,70 @@
    "date": "2026-12-04T00:35:52.000Z"
   },
   {
-   "id": "65c68bfa98c8",
-   "cat": "ia",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "source": "TechCrunch",
+   "id": "f131b82556d8",
+   "cat": "finance",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "lang": "en",
-   "image": "",
-   "date": "2026-12-04T00:14:12.000Z"
+   "image": "https://images.mktw.net/im-08451814",
+   "date": "2026-12-05T22:00:00.000Z"
   },
   {
-   "id": "6c7d117aaa8b",
-   "cat": "ia",
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "source": "OpenAI",
+   "id": "8a7e9ccbbf3a",
+   "cat": "finance",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "lang": "en",
-   "image": "",
-   "date": "2026-12-04T00:00:00.000Z"
+   "image": "https://images.mktw.net/im-90868481",
+   "date": "2026-12-05T20:00:00.000Z"
   },
   {
-   "id": "a9a9d5e638d8",
-   "cat": "ia",
-   "title": "Silicon Valley, is this your king?",
-   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "source": "The Verge",
+   "id": "ba435ed71a19",
+   "cat": "finance",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
    "lang": "en",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "date": "2026-12-03T23:15:00.000Z"
+   "image": "https://images.mktw.net/im-59772288",
+   "date": "2026-12-05T19:00:00.000Z"
+  },
+  {
+   "id": "58b4fca39bfe",
+   "cat": "finance",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-88187690",
+   "date": "2026-12-05T18:00:00.000Z"
+  },
+  {
+   "id": "4ddbfadb7070",
+   "cat": "finance",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "source": "CNBC",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T16:58:33.000Z"
+  },
+  {
+   "id": "3ca2589ed7a2",
+   "cat": "finance",
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-50910665",
+   "date": "2026-12-05T16:30:00.000Z"
   },
   {
    "id": "41acb1447e5c",
@@ -703,6 +769,28 @@
    "date": "2026-12-05T16:01:00.000Z"
   },
   {
+   "id": "4598fc2de37b",
+   "cat": "finance",
+   "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
+   "source": "Anchorage Daily News",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T15:21:07.000Z"
+  },
+  {
+   "id": "928388c07f48",
+   "cat": "finance",
+   "title": "Higher Bond Yields Are Testing Royal Bank Of Canada Stock And Global Banks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeE5yOFlnSnhOU3dzb2p5UzN0M0N6VUVybUc3MlRKWWc2R3RfeWZKMkxLZDlDb3pqRENBTk5SaHIzTjc2U0xDOUpZWWhvaldnLXY5U0hTQzVRM29OcTFwZmFWMjRBdWdlRllqN1BwVjFXU3d4UjdVbGhha3hneklSc2t3b2NOdEFyWUk3NjBzY3g0NkFyS1ozdldHd3pMZw?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T15:12:35.000Z"
+  },
+  {
    "id": "9fed757e7428",
    "cat": "finance",
    "title": "4 High-Yield Telecom Stocks Retirees Should Buy Next Week, and None Are Yield Traps",
@@ -723,17 +811,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-05T14:17:00.000Z"
-  },
-  {
-   "id": "4ddbfadb7070",
-   "cat": "finance",
-   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
-   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "source": "CNBC",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T13:54:33.000Z"
   },
   {
    "id": "ee5a91333f37",
@@ -791,81 +868,15 @@
    "date": "2026-12-05T13:24:00.000Z"
   },
   {
-   "id": "3e53efd04931",
+   "id": "96092ac5db64",
    "cat": "finance",
-   "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-   "summary": "The trust funds that support Social Security are expected to run out of money within the next six years.",
-   "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-49757924",
-   "date": "2026-12-05T13:16:00.000Z"
-  },
-  {
-   "id": "ff91f31ff716",
-   "cat": "finance",
-   "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-24809461",
-   "date": "2026-12-05T13:16:00.000Z"
-  },
-  {
-   "id": "73a7ce61fde9",
-   "cat": "finance",
-   "title": "How to invest your retirement account like Warren Buffett",
-   "summary": "These three principles don’t have much to do with stock picking or market timing.",
-   "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-80904107",
-   "date": "2026-12-05T13:14:00.000Z"
-  },
-  {
-   "id": "f080e9c75843",
-   "cat": "finance",
-   "title": "Why has the stock market’s most famous predictor failed?",
-   "summary": "The market might not be as overvalued as we thought, but it’s not all good news",
-   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-56272566",
-   "date": "2026-12-05T13:14:00.000Z"
-  },
-  {
-   "id": "128f661976c0",
-   "cat": "finance",
-   "title": "What it’s like to study abroad — 40 years after graduating from college",
-   "summary": "University programs in places like Italy and Japan give adults a chance to be students again.",
-   "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-06958134",
-   "date": "2026-12-05T13:13:00.000Z"
-  },
-  {
-   "id": "aef1aa7aca02",
-   "cat": "finance",
-   "title": "Skip the 12% Yields. These 4 Monthly Payers Have Track Records Instead",
+   "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEd0dThqR2hOZ3N3cDNoWnN1QkgxN2JNYnZNRDV2RVkwdlhSa0J4STEyR0Y1aWllV3JmbTVvUmdNSEFZV2ZpV0NEZFpsaEhUZjRNWG9tbkF1Yk04Q0lnb3dMRV92R2h5cHdiM2FCVEJEVmk4YUFoa3hGbkx0Y0JGX0F5dDJRN0M4UHJ2VllhdU9hMVpUQnNFMW9Yc0UxTk5SQS1hdXJ0U2doajEwOEU4TUdB?oc=5",
-   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
+   "source": "MarketWatch",
    "lang": "en",
    "image": "",
-   "date": "2026-12-05T13:03:00.000Z"
-  },
-  {
-   "id": "353ff5bed391",
-   "cat": "finance",
-   "title": "These 3 Dividend Stocks Pay Out Less Than 55% of Their Earnings and Keep Raising Their Dividends",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjN3cnlTc0NuUjExQmdDZ3dNWGRxNXo3VEdmakFGX3doRjZfYW5SMHEzeW1EalFoWjVSaldwZEJkNG5EZl81NFhLWlN6TjBCMFExdGsyUk5Kb1N4QjhvSGhjSGFLUkRNNlh0aHNGR1JnRlowOUlTYXhnN0d5RFNKOHVHdnE2VDVOQ2VVdVdzSlNTWkJxQzhib29KVC0wZzNKSzNVQ0xOeEk0MzNiN1N1ZzNmdVJrSVRyTFVmRmZKOWhTVWtURXNIMW5hTmNOZ3hpMlh6d0VB?oc=5",
-   "source": "24/7 Wall St.",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T12:17:00.000Z"
+   "date": "2026-12-05T12:30:00.000Z"
   },
   {
    "id": "844e547e1da9",
@@ -879,6 +890,17 @@
    "date": "2026-12-05T11:21:50.000Z"
   },
   {
+   "id": "4dce338757de",
+   "cat": "finance",
+   "title": "Chronique Hebdo. Le grand mercato de fin d’année",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2dSb1AzdHNuVUJXdjNpRXJMdkNfSjIwVWtsZDhDZ0xpaGpudm9ETVRrUldBQVItR0F3VTNWQVdadE5sTzhtVS1Bc1ZCZkVnZjl0VzhZd2lKZG5OYXc5T05UN2xna3J5Zll6TTYzM2NKZnppSWV3VEo1R2hORmY0ZXNUUW5TR2plNFBaSXBhZw?oc=5",
+   "source": "Boursenews",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T09:46:22.000Z"
+  },
+  {
    "id": "d55c8d7969a9",
    "cat": "finance",
    "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
@@ -888,17 +910,6 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-05T09:30:09.000Z"
-  },
-  {
-   "id": "76bf7291c4e1",
-   "cat": "finance",
-   "title": "Treasury, Eurozone Bond Yields Rise",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5",
-   "source": "WSJ",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T09:07:50.000Z"
   },
   {
    "id": "a059b9e77597",
@@ -943,17 +954,6 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-05T06:09:00.000Z"
-  },
-  {
-   "id": "4598fc2de37b",
-   "cat": "finance",
-   "title": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
-   "source": "Anchorage Daily News",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-05T03:21:07.000Z"
   },
   {
    "id": "cbe6a091e3bb",
@@ -1011,15 +1011,15 @@
    "date": "2026-12-04T21:52:00.000Z"
   },
   {
-   "id": "d8016a3d4d5b",
+   "id": "27476d200e62",
    "cat": "finance",
-   "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+   "title": "Stocks slip on Nvidia filing delay",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM05NUDlXci03b2hHNzF2ZmUwamUyMU1sX3AzQ1h4OWtQdFZtVmFxUGhEdGxVZXRjWVp3Rk1xNnIzS3l3OFExMmFTal84OFE4N2tTZG52ZUZ3aVVWbXFOS012UVNrbGtZbno0R0V3aGc3LUM3VVNwTnZGZFZnSnFtdlk0OWVMNkxHTEd5aUNLZE9SZk4zaHdCV1k2ZlRQc093cUdvbFdzWEYyTWFBSVE5ZXNkeUk?oc=5",
-   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5",
+   "source": "Yahoo Finance",
    "lang": "en",
    "image": "",
-   "date": "2026-12-04T21:40:39.000Z"
+   "date": "2026-12-04T21:41:43.000Z"
   },
   {
    "id": "dfe69008c70f",
@@ -1066,6 +1066,17 @@
    "date": "2026-12-04T19:29:18.000Z"
   },
   {
+   "id": "7edb4f2df6a4",
+   "cat": "finance",
+   "title": "4 Stocks to Buy for 2027: Wall Street's Top Picks in AI, Health & More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXJ4OWw4Nzg5MVZjRzhrbllQQWZKa2tEcWF0c25GNVptcExfM1BSeUVJeEJWenFUeVA1c3Z4ZkRMVldkTmZVTXZnVkdtaU5VSktNd3BzUnVBS1UwNVJueThrelR2MzZqOGwzYklheWZBMEVuRFZXQktBUHEzMFlwSkJEWldvb01USERZWVQ3YlY?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-04T19:00:00.000Z"
+  },
+  {
    "id": "845a3463ade4",
    "cat": "finance",
    "title": "Le CAC 40 stoppe sa série, l'IA questionne encore",
@@ -1075,6 +1086,17 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-04T16:58:28.000Z"
+  },
+  {
+   "id": "1fb1ddbdad4b",
+   "cat": "finance",
+   "title": "Solutions 30 se : Soupçons de diffusion d'informations trompeuses, de blanchiment et de manquements d'initiés… Le dossier Solutions 30 passe dans les mains du PNF",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNamRXeTYzVmFfUTVIQ1VBSE9fbmV1VDhLRG9mdlllbGR6T0R5QklneFpMc1JkUHY1MjFialhVZjdzSjBCR0hLTXkwazZBOVR0Y3UwSG5ycXQzbk9ZaWZrYTc0eDlWUi1DNmNjWUFqeXhHTmRuNkdiRUZQczM4NGdCLUQ3NVVQTlZRa1RJRDlIU0Y4Nm44XzJhblRkb2Y5X2pfclZfbVg1WnI2eC0yT0VQOTJPOUV2OTZHV2RtMzJMUnU2NVZVMDVaSzRmaUl2UG81ZW5Hbld4bDlveE5CTkFJMWpadEF3bDJ5emtxU0s1VGZ6cy0tSjI3VlJFMlRERUw0aXlmbTdqVG50MVdpVkFFeUE3Ml9pblNGQjYweFZrZGk0Yjc4MlVXREZPc3NuTF9XcG1wTGU1WUlmamRWd3pOZjlWQjMtSHcyM0stRlEtQVJZRnJHalE2bjh3?oc=5",
+   "source": "BFM Bourse",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-04T15:05:20.000Z"
   },
   {
    "id": "30e89647b2de",
@@ -1088,15 +1110,26 @@
    "date": "2026-12-04T14:59:42.000Z"
   },
   {
-   "id": "a55cdf08f354",
+   "id": "c8421a59f98b",
    "cat": "finance",
-   "title": "Nvidia pourrait reporter la publication de ses résultats financiers trimestriels, selon Semafor",
+   "title": "Wall Street ouvre dans le désordre, Nvidia pèse à nouveau sur le Nasdaq",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNM0lCVVZtTGhCU0YxWU81OWtGQmg3RnVqN29zNW84SENudGdhSW9Yd21BOGp0aGpEMlBoNmJUMWp2dlZ5RFJjUVZPckthS0thaGM1RUJTbmktajlQMGRIcUdKU0I4OWhuVWgxVDY1dlE5OXdlYUx2d1lSYnFrem1ZX1ZGM0NMLVVVcC1fTnI5Nm1wQ0NOUHhOTHpwekt1R09nS3RaWmxoZlBhZzBwb0h5T1R3ZHRDRG5tTmt1MUw3ZFVrbkFiRjRSeEJ5N3NHamZwaHFVSFhIVV9ndnBGZzNEWTNxMkJ0Nkd2Z3RjeHFTVUJFc0lLeFQ0TVhzX0FyckJuRFV5TWFUc9IBhwJBVV95cUxNM0lCVVZtTGhCU0YxWU81OWtGQmg3RnVqN29zNW84SENudGdhSW9Yd21BOGp0aGpEMlBoNmJUMWp2dlZ5RFJjUVZPckthS0thaGM1RUJTbmktajlQMGRIcUdKU0I4OWhuVWgxVDY1dlE5OXdlYUx2d1lSYnFrem1ZX1ZGM0NMLVVVcC1fTnI5Nm1wQ0NOUHhOTHpwekt1R09nS3RaWmxoZlBhZzBwb0h5T1R3ZHRDRG5tTmt1MUw3ZFVrbkFiRjRSeEJ5N3NHamZwaHFVSFhIVV9ndnBGZzNEWTNxMkJ0Nkd2Z3RjeHFTVUJFc0lLeFQ0TVhzX0FyckJuRFV5TWFUcw?oc=5",
-   "source": "Boursorama",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYlZBMHg1dWx2dDZkLXdRYVd0RnZsYk9OOUpGZ2JKb0VmUWg2TXNjVnR5TDg4WHRkLWFSMTBRakV4NGkxY2RnWk5zUHFyc2lTUkZlSkMzOEdydkV4eU5YV2FZSWNIbGE3bzJRWVVmOHpzTUl4Yi1tU29zV0JLcUQtYW92NW5TN0htcDhjN1dEZDMwQ0o3V01CTkhta2h2ZmN2MGc5MUh5Z3hhZzZtaVRIaUptalpXZk1xQVRrQXNGSkRVOEJpeko1dVZHdzl5Y3FXSFo3ZUc1LW0?oc=5",
+   "source": "Les Echos",
    "lang": "fr",
    "image": "",
-   "date": "2026-12-04T14:17:42.000Z"
+   "date": "2026-12-04T14:55:24.000Z"
+  },
+  {
+   "id": "258333bfc5f2",
+   "cat": "finance",
+   "title": "Les obligations vertes ne garantissent pas des entreprises vertes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1hMQ1R1QjVXV3htRlVVQTJMWl81T2VTNzlQbkkwbjFQSVk1a1p2MzJ4SlQ2ZUtlMjNnUFhWMzdRWDI4MXlYaUxpMGx0ZlFTTHN4Y3FzN3ZvQ2Q0Q2oxSGx4U2hIZ2F6dGtQQm5BN3JjSXJTY0hzV0dzRTN0Y0lUVlBKVG5jenE5V2ZXeUtsdTdYOXpBbS1IaQ?oc=5",
+   "source": "Paperjam",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-04T14:15:17.000Z"
   },
   {
    "id": "b43160d56f3a",
@@ -1108,6 +1141,17 @@
    "lang": "en",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
    "date": "2026-12-04T13:26:00.000Z"
+  },
+  {
+   "id": "9052862fce47",
+   "cat": "finance",
+   "title": "3 Regional Bank Stocks Facing The Fed’s Higher For Longer Rate Test",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUszVFk1X0FRM08tZWNUYmNQdjFsRlprN2JDd214MWNmN1Ytc3ZfaThpcFlWUEFTWFlsYkhmLW56T3pRU09jbmNJSk5zUFlzdmxJNFpIRHFlekFHbWJYY1J0ZXpTNXlLZTlHaWNXaHZaQS1yY3VqaWF6NG9vcEt0czVqRi1mUjUxMDVwdjIyMEZxbXNMZFZvTTNR?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-04T13:12:15.000Z"
   },
   {
    "id": "91357d3317b1",
@@ -1130,6 +1174,17 @@
    "lang": "en",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
    "date": "2026-12-04T12:37:44.000Z"
+  },
+  {
+   "id": "1975547f2791",
+   "cat": "finance",
+   "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWE9PMGducTQ0bVlENmVpUzA4Q2N4ZnlDRFRKZ3FZMFNtbkdHYmUwcWthaFJKdHFoTUZGNU5WMlZFcWhvYzdFUkVrdVJSSDI3MkgwbVU0alNBVDVtU0MzZ0pMd3JFVDc1ZEhMU1F1U3c3ejJZbV9PYUJGbm92c2tRZzZDVXNZcjhpOU1fczdfV21TeW1PVUM1TFZzX2dqa3ZDeDdfNS1IQlVfbV9mMHRkU2ZRcHZVQlJXNnRMb3JB?oc=5",
+   "source": "Kitco",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-04T12:34:06.000Z"
   },
   {
    "id": "98c8f626c69f",
@@ -1163,17 +1218,6 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-04T11:52:00.000Z"
-  },
-  {
-   "id": "ab63ed669e5b",
-   "cat": "finance",
-   "title": "Les marchés financiers thaïlandais seront fermés lundi pour cause de jour férié",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlJhYWdGaUl0NnpjUERnN2l2MHdCTVF5UGx6bVRvUkVhU2RxTE42MGRHaGRIdXJUSFZjZUlQY1RLY0VNVWdLRjhoeHlqazZhVmZCNERDYV9PNjlsdnhPdktpLXprMDBwMVFIOFh6c3c0MlJVX0hqdHhaaU5tWVh2RXpaYWExVXBJRG8zQWMxUGtBU1I5eXlUbUE3MzFKcmcwTlZNa2hOcjdTcG9teVo5aVlFWGhMQnlma0M4TVJieDJaMFg0eG9odElGY1NCNVVLeldOcWVR?oc=5",
-   "source": "Zonebourse Suisse",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-04T10:11:50.000Z"
   },
   {
    "id": "436042d15670",
@@ -1297,48 +1341,268 @@
    "date": "2026-12-03T20:04:53.000Z"
   },
   {
-   "id": "ec252d263bde",
-   "cat": "finance",
-   "title": "Treasury Yields Stabilize at High Levels",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
-   "source": "WSJ",
+   "id": "f4c36d7f1f96",
+   "cat": "monde",
+   "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+   "summary": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+   "source": "New York Times",
    "lang": "en",
-   "image": "",
-   "date": "2026-12-03T19:52:00.000Z"
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+   "date": "2026-12-06T00:43:39.000Z"
   },
   {
-   "id": "9ba80fca0b9d",
-   "cat": "finance",
-   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "source": "CNBC",
+   "id": "9e54c564421f",
+   "cat": "monde",
+   "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+   "summary": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
+   "source": "New York Times",
    "lang": "en",
-   "image": "",
-   "date": "2026-12-03T19:08:31.000Z"
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+   "date": "2026-12-06T00:31:13.000Z"
   },
   {
-   "id": "ba353d6f8167",
-   "cat": "finance",
-   "title": "Marchés financiers et Blockchain : La Bourse de Nairobi s'allie à Circle pour explorer l'usage de l'USDC",
+   "id": "eada3c60c0d9",
+   "cat": "monde",
+   "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+   "summary": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T23:47:23.000Z"
+  },
+  {
+   "id": "5b1b5852dac8",
+   "cat": "monde",
+   "title": "Army Set to Execute Nidal Hasan by Firing Squad",
+   "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been set to be live streamed.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T23:13:49.000Z"
+  },
+  {
+   "id": "02d31a256b18",
+   "cat": "monde",
+   "title": "Aux États-Unis, la Fed face à l'inflation et l'\"exubérance\" de l'IA",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOE85dVhnTUoxdWxUY25LeFJBR1JGR0RkeDBzcV9QbEp2Z2hQelEtYkN4RDJkSk9DRjhIUTZncjlCRXB6VGRQc1RpakVNaTA3WDVGWTBqVGFEMHY2QzEtdmFpX3N1N3prZlltUlEzLUU2LWpteUxOaW1NdVQ0ZnZIaURzUFA5ZXhwelZFTTYtaGlwd2VsRHE3WmhqTWxVbU9WY0JaZ2tPNF9PczR1QTVYY1F4OFZTM0lXNGpzeHU0ejhjS0o5ZlYyN1M2Zw?oc=5",
-   "source": "Afrique IT News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WWXBWdjRCTmF2aFFkSngwd2Riblg5RWlsLThvRW9FUDdJa3NOc3dJUXVGa2tTaXBhN1FTdGZrbm9hOUthTTBYN3lTZlNXZlphamRrTmVaVmh2YXM2c1hwVUdn?oc=5",
+   "source": "TradingView",
    "lang": "fr",
    "image": "",
-   "date": "2026-12-03T18:09:56.000Z"
+   "date": "2026-12-05T23:01:07.000Z"
   },
   {
-   "id": "b418d85d6881",
-   "cat": "finance",
-   "title": "Les équipes de communication des introductions en Bourse font face à un public plus large et plus bruyant",
+   "id": "a6f8de214e1c",
+   "cat": "monde",
+   "title": "Susan Russo, Who Challenged Her Firing Over the Pledge of Allegiance, Has Died",
+   "summary": "She was dismissed from her job as an art teacher in 1970 then successfully sued her school district for violating her First Amendment rights.",
+   "link": "https://www.nytimes.com/2026/12/05/us/susan-russo-dead.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-05T22:44:14.000Z"
+  },
+  {
+   "id": "858349d07a35",
+   "cat": "monde",
+   "title": "Protesters Call for Change After Latest ICE Shooting in Texas",
+   "summary": "An immigration agent shot and wounded a man after a pursuit in San Antonio on Friday. The mayor has promised a local investigation.",
+   "link": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-ICE-sanantonio-sub-glbj/04nat-ICE-sanantonio-sub-glbj-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T22:26:05.000Z"
+  },
+  {
+   "id": "5aa8620f157f",
+   "cat": "monde",
+   "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
+   "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
+   "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T22:19:08.000Z"
+  },
+  {
+   "id": "4bbb82f9686e",
+   "cat": "monde",
+   "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+   "summary": "Their presence at the federal courthouse in Kansas City shows how rare capital cases are in the military.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-gitmo-hasan-top-art-01-hpjf/05dc-gitmo-hasan-top-art-01-hpjf-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T21:57:47.000Z"
+  },
+  {
+   "id": "9cfd91013e10",
+   "cat": "monde",
+   "title": "EN DIRECT, guerre en Ukraine : les dernières informations",
+   "summary": "En visite en Estonie, Jean-Noël Barrot a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
+   "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+   "source": "Le Monde International",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/d32a949_ftp-1-z1jdt42jo7zx-285168da2fef46b49697fc9a1932f3c3-0-d30ae16fada24b8a9604062a59a02e7f.jpg",
+   "date": "2026-12-05T21:51:13.000Z"
+  },
+  {
+   "id": "6b1a785933cd",
+   "cat": "monde",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+   "date": "2026-12-05T21:48:29.000Z"
+  },
+  {
+   "id": "8fa5e05e567f",
+   "cat": "monde",
+   "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+   "summary": "Investigators are examining several possible causes for the strike in the Strait of Hormuz on Friday, officials said. A leading theory is that another U.S. aircraft was involved.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DC-PILOT-htcl/05DC-PILOT-htcl-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T21:45:44.000Z"
+  },
+  {
+   "id": "28545ca45405",
+   "cat": "monde",
+   "title": "Meurtre d'un patron d'assurance aux États-Unis: les avocats de Luigi Mangione réclament 25 ans de prison",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXpTSFR0NGhkd3ZwWDRCc2tEVW9EZzE0Ymxlekp5UmY3ZkZwLVF4bENPR0dIRDgyTXFDZEROVDVmM3psbTUtYndZSUZEMmRoWlBmZDNsQUY0YTZBSExQYnJ1LWhncGM2dWd0d3BuV3VUSWo4U1RZUGZjdWhENGY0TWk4cmRFbmVieHVBcXhDNU9LVEJkZmhTRDd2Ymc5VFU3M2pfWGZQUQ?oc=5",
-   "source": "Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRWNzcjJzaktnVTB2M09jWG9qbkJWZU9GV3NLR29uNDFMcXBhUVBiaVJVTkMtSnplOWpRNFZXVFo0RXFoRFNZUG9QbFQ0QXJva3JuekR0dmZLdEgzUlhfUVdiRko0RXE2ZHhRMEctTXFsTWEwYVBvWHZKY1loQWMxT3BOU216RWtZLUpDTzNJOEZxcVh2aXJNYjlocHVMdzB0MXBUSHcyYlZZTF9sT1cxWFAwLXQwcVl0aVhLRlNIbl9PWVhBM21aR2ZUZ3RJeGRocEtTQWhsVEVaUEwwZlNORVU0REo3aXliN3dBTnVNVGIxUHVPZ1dDaDhYRjlWU2tuWjJrVFE2dks2ZkVGYnVkcFVqYw?oc=5",
+   "source": "BFM",
    "lang": "fr",
    "image": "",
-   "date": "2026-12-03T17:59:00.000Z"
+   "date": "2026-12-05T21:23:05.000Z"
+  },
+  {
+   "id": "cc63e92f2fe1",
+   "cat": "monde",
+   "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+   "summary": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
+   "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+   "source": "NYT Politics",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T19:43:37.000Z"
+  },
+  {
+   "id": "96d1400e73dc",
+   "cat": "monde",
+   "title": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb0ZBZVBpR0owaHp3WE5lTHdEbkpJMWFCcVF1NFRGN1dxaFFkOUNBTW1KbkoyQXkwQ3otSkNVQ0hLWkp1ZEgzeW0xazh5SDgwaTV1SDdzc1phWm12X05KRjNCdWFQU25VQ2JoTGdlRXZWaXMtSjN0bXhPdWNLVlZJWTdSUHVHSHk2bnlLWGlLd01wRENaS1FRUmtOYXZQRFBCdmM0eFprR0ZVSUVOX3RXMklmZ20zWUJRRk1ka2NYX2cySHRCQVM5T2d5RGloMS10Y2dBWllpazVBOUhVaGkwTTFyUnE1ODF1Y1NCT1hOaXRpQ051NWVhWE93?oc=5",
+   "source": "RFI",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T19:40:21.000Z"
+  },
+  {
+   "id": "05c21b93565d",
+   "cat": "monde",
+   "title": "États-Unis : Nidal Hasan a été fusillé au Texas par un peloton d’exécution de l’armée américaine, une première depuis 1945",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxORXdxYmswTnJuVjVoQlpCZDRpRVNEM2tMeGZEakpUaEc1b0VrRlVaeXFpWGZTdzNYLWc5TE1LR3R3VWxPWXpMZ2JndFB3S0gxVkdIcUM2R0RzRDluVUtjZVFHMldiU3dtRFAxZHhpaDJMN1hOak5xUXR6ejVkTzFUT0hmZURtcnZwVUxXYjkwSm5vcEJyYWc4Nk44Zmp2OFFxZ2NmQWtUYUd4Y2FqRnk0dExNdG9Mc3YtYloxMEhWMWhBNmVORWp2SFFZYWEtbkpKckZaLXZPTFFGblpXZzVjemQtME9ZeGRiRmFNbWhjOFlSVWJrNzd4R1lwSnJFLWRpRTU3MTdCX3RVS2NaMkFkRkRuTmtLRm9TaVRNN3JmQ1pwN2dxcFE?oc=5",
+   "source": "Ouest-France",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T19:28:32.000Z"
+  },
+  {
+   "id": "296296d20935",
+   "cat": "monde",
+   "title": "États-Unis: Nidal Hasan, auteur d'un attentat contre des militaires, a été fusillé au Texas par un peloton d'exécution, une première depuis 1945",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTGR6Q0d2MHJTNHZ1ZnJ1azRJaWxfazJaSVR3bGh4VTVnY0N2YlNndTVYbkhoaEZ3Z3VnMkZzcGJkZm9uN3Y2elhBVHMtTHhoMV9rdWUyRWpVMzYxbTVCUnhKc2RTaGdhTG9hb1NjS0tGR3VKY2xOaERlVXdNYVhPLUthTUVpcVhGSk1UVC1tQVFuQkt5ajdDQnVheEc0U1pzOTlrTWFVN1RWWWFIc1VmWWx3SHdzRWJpeEJtSG5ndnNmdXFVRFA0TjQwV3R3Tng4MWNTZmM2NlAyUnc4S1RfYnVSRkJCUUY2TDU2RmVQcEJDdnEtVk94d2wwS0VDUmpsU3NELVpJWjI1emhKMDFocWpaNHczYzBsMmZWR1NiWWFIcTFNbWNvQXhrcjB5LTVLN2VOdzJR?oc=5",
+   "source": "BFM",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T19:27:26.000Z"
+  },
+  {
+   "id": "c5d9f2df293e",
+   "cat": "monde",
+   "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+   "summary": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre mondiale, dont les leçons semblent avoir été oubliées.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/12/03/725/0/6500/3250/644/322/60/0/300aab0_ftp-1-23wouobg8qhc-2026-12-03t174932z-1587696211-rc2h0paorin5-rtrmadp-3-usa-military-execution.JPG",
+   "date": "2026-12-05T19:24:06.000Z"
+  },
+  {
+   "id": "00d160a730dc",
+   "cat": "monde",
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "date": "2026-12-05T19:04:15.000Z"
+  },
+  {
+   "id": "ecfd073f4dc7",
+   "cat": "monde",
+   "title": "États-Unis: Donald Trump accorde une grâce posthume à Billie Holiday, condamnée pour détention de drogue en 1947",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalFPMWxWUU51UGpLSWs3a3RFdzZjbGN5bmRhRVE5MkJneFBYTnU5bDdMN1UtVzgzOWx4dGFRWjFpcG9TdlBISzdzaUhvMy1SNHd6dmFIZmF6eEtUTElfRmtFV0plMUs1MUJVeVJKNm9yUW8tVWJESkZqaWFMbTdweW43UTBsaWxxNHA0dmh3VDBYNlJxai1WZnJGVVYwYmpkbGdhb1ZvTGI4eHhRVjZuTVYyRFNsYTc0TzBVeWhqeFBrWW11dHhyNV8ySjEyWUxwcE80bXpUSGRfZF9fX2l2SWwtRG5ZUGJGMHllS3hzVndhakZtTXc?oc=5",
+   "source": "tv5monde",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T18:26:00.000Z"
+  },
+  {
+   "id": "aa9fbd599a6d",
+   "cat": "monde",
+   "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+   "summary": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
+   "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+   "source": "Le Monde International",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/10/30/559/0/5780/2890/644/322/60/0/b9b9f78_ftp-1-3vigg8sxa9sp-afp-d4wa29f.jpg",
+   "date": "2026-12-05T17:10:42.000Z"
+  },
+  {
+   "id": "087feec2b4ba",
+   "cat": "monde",
+   "title": "Trump renames California forest after film star John Wayne",
+   "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+   "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+   "date": "2026-12-05T16:59:38.000Z"
+  },
+  {
+   "id": "09f46adb678d",
+   "cat": "monde",
+   "title": "Les Bleues accrochées par les États-Unis, la première place leur échappe | Rugby à 7 - Le Cap (F)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbnNacWxzUmtyZjNRSzhzSjRFQjZJaFh5SldWRHViN2wzM3pVMmZ2bHRhYWNjX0dWTnZjTUtlcTQtTHVBeG94d2UyeHJoVl9lanJTakhfTWphVzB4U3VvZ2xfRnlyVjY1cW93U1BkTElDOVM4XzJyRGs1V0lQbzktMkFLRVdGUGdka3U3UnBHYW9DVVJiZFZoMnIxaHExd1hxeXJ3cFZXdkpFLVNDV0ZsZkFZcWQ2SGdXZWlTNng3ZXNsN3RmRzBz?oc=5",
+   "source": "L'Équipe",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-05T16:31:51.000Z"
+  },
+  {
+   "id": "e3d08418101a",
+   "cat": "monde",
+   "title": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
+   "summary": "Une attaque russe « de grande envergure » a fait huit morts à Kiev, Kaniv et Zaporijia, selon Volodymyr Zelensky.",
+   "link": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
+   "source": "Le Monde International",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/db2c0f4_ftp-1-1wjt2mxso11f-6e9faaf3f03b4abfa10f6d9a7ebf46ac-0-5fa2e19853a345978422d38e37b4cbd8.jpg",
+   "date": "2026-12-05T16:20:27.000Z"
   },
   {
    "id": "b87c7584c885",
@@ -1385,28 +1649,6 @@
    "date": "2026-12-05T15:30:38.000Z"
   },
   {
-   "id": "65b4340dd35e",
-   "cat": "monde",
-   "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg",
-   "date": "2026-12-05T15:11:37.000Z"
-  },
-  {
-   "id": "5b1b5852dac8",
-   "cat": "monde",
-   "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
-   "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad will shoot him to death at Fort Hood, Texas, on Saturday. The execution had previously been scheduled to be live streamed.",
-   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T15:10:03.000Z"
-  },
-  {
    "id": "8669ab71fa6e",
    "cat": "monde",
    "title": "Sur le front ukrainien, des agentes du renseignement sauvent des soldats : « Nous savons presque toujours où les bombes russes vont tomber »",
@@ -1416,28 +1658,6 @@
    "lang": "fr",
    "image": "https://img.lemde.fr/2026/12/01/549/0/3000/1500/644/322/60/0/93ce7c8_upload-1-h8ocyzsdgsfu-sujet-femmes-soldats-renseignement-2.jpg",
    "date": "2026-12-05T15:00:14.000Z"
-  },
-  {
-   "id": "dae4989bce76",
-   "cat": "monde",
-   "title": "«Je vous conseille de faire du pop-corn»: l’audition spectaculaire de Jensen Huang captive Washington",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1d6cUliZUFCdC1qTkZoUDRvNTBhb09Qak9oM0FPMzE3N1VvRDZpeF9XOEZzNk1LQUFiaXZ6eEdfVlpTZnZLTW56cFJGRGRXczZNVkFmZVBrc0cyTjhjLWZzTXNrZlo2OEdodnF1X2xSTjlfZ1hrX080QzdHcnU3RmhSd2xXVVcwUVk3WWJrTDRpUXV2anZKU3hlMWtjYmhfc0U5VTdjbU1uTzdSNGU4RFRyUDVvb1k3V0tTZ1hlWG1iMVVQMm1sb1lhMkc?oc=5",
-   "source": "Le Temps",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T14:48:00.000Z"
-  },
-  {
-   "id": "5aa8620f157f",
-   "cat": "monde",
-   "title": "Military’s Firing Squad Follows a Contentious Period of Executions in U.S.",
-   "summary": "The botched execution of Christa Pike has renewed the focus on capital punishment across the country.",
-   "link": "https://www.nytimes.com/2026/12/05/us/nidal-hasan-fort-hood-shooter-execution-christa-pike.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-executions-america-vftw/05nat-executions-america-vftw-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T14:44:00.000Z"
   },
   {
    "id": "654762ce9135",
@@ -1467,7 +1687,7 @@
    "title": "Trump Chooses Michael Waltz to Be White House Press Secretary",
    "summary": "Mr. Waltz is the U.S. ambassador to the United Nations, and previously served as President Trump’s national security adviser.",
    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-michael-waltz-white-house-press-secretary.html",
-   "source": "New York Times",
+   "source": "NYT Politics",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-waltz-asda/04dc-waltz-asda-mediumSquareAt3X.jpg",
    "date": "2026-12-05T14:20:29.000Z"
@@ -1495,32 +1715,10 @@
    "date": "2026-12-05T13:55:55.000Z"
   },
   {
-   "id": "f21f13392b13",
-   "cat": "monde",
-   "title": "EN DIRECT, guerre en Ukraine : « La sécurité de l’Estonie, c’est la sécurité de la France », dit Jean-Noël Barrot",
-   "summary": "Le ministre des affaires étrangères français, en visite en Estonie, a annoncé samedi que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.",
-   "link": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/05/691/0/5190/2595/644/322/60/0/6aa853b_ftp-1-k2sc7kol8rk7-afp-d9kt2hb.jpg",
-   "date": "2026-12-05T13:43:51.000Z"
-  },
-  {
-   "id": "6c7c26bce07e",
-   "cat": "monde",
-   "title": "\"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRzVJbzlwT0tueXZjNF93bmNqaUhmV0hyRDg5UnpTZFNOV0kyWi00VmFOY2lsMHliaThFcWtCb043MHpPNWoxZ0c2cUotTkpZX3pvc1hNRzROQkM4V1hDbUVwbXFrdy02WEdIa0owZGZkakJJZWFrTDBUXzhYNWdfNHdiS3pPSVlsM1VuVXFKRXpmbGVfT2h3bFRwTzVkemZpOURpeWwtbS12SmZfS094MGxSc09Na2RtSlo0RnNuM052MDN0aW9pWnFDblZlSWdOX1p4SnA2QjNHOVZudDBFRm9PdWhOYk9VbTltUmlMcTdwWmpycTc5S0Z5ZnhmRUNMRXNqNkM1MUJFSmg3OXV3Nw?oc=5",
-   "source": "franceinfo",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T13:38:44.000Z"
-  },
-  {
    "id": "fec2bff6f6f4",
    "cat": "monde",
    "title": "Au Pakistan, une prise d’otages sur un vaste projet minier menace les ambitions du pays au Balouchistan",
-   "summary": "Les autorités ont fait état, samedi dans la matinée, de 5 morts et 14 blessés et ont affirmé avoir tué trois assaillants à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation dans le district de Chagai, dans l’ouest du pays. Elles ont évoqué « une vingtaine d’otages, dont quelques étrangers ».",
+   "summary": "Le gouvernement a annoncé, samedi, la mort de cinq civils pakistanais et de trois ressortissants étrangers à la suite de l’attaque qui a visé un site du géant canadien Barrick Mining Corporation, dans l’ouest du pays. Le premier ministre a présenté ses condoléances à l’Australie et à l’Afrique du Sud.",
    "link": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html",
    "source": "Le Monde International",
    "lang": "fr",
@@ -1550,17 +1748,6 @@
    "date": "2026-12-05T12:30:09.000Z"
   },
   {
-   "id": "00d160a730dc",
-   "cat": "monde",
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-   "date": "2026-12-05T12:28:39.000Z"
-  },
-  {
    "id": "41a1d3e38bfb",
    "cat": "monde",
    "title": "Les Français battus sur le fil par les États-Unis | Rugby à 7 - Le Cap",
@@ -1570,28 +1757,6 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-05T11:34:23.000Z"
-  },
-  {
-   "id": "419baae5b59f",
-   "cat": "monde",
-   "title": "Donald Trump nomme son ex-conseiller à la sécurité gaffeur Mike Waltz porte-parole de la Maison Blanche",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOU0RiYkUxSW44WmdpZU9uWUsxMHhoOHUzclVfWHBUN2sxU1d5TTh6YkJpLVJnS2dWckljQk4wMnhlNGZ6TVhyTTYwY1d2VG5wSVlZWEdHM2hyUVN3d0hLc0hqR25hUE1EenA1d0JpQ3RlZ2ZiUml4cnVWVGpHYzh2amlOdHJGNUQzdmVOaVQzT0M1bUdqMmdxWHphSlF6UlJPMzB2Rks5d01sVzdVSURPTGgyTUJYNUg2SUtoMVpQUUlCN0JzMXlzM3NiV1hmVXZuRV9aaEVpU2ZEMzZsS1FHSXRhNFl0Q1JSamNwLUhmSTNXbzBqR2tLelZfWXFWMUYwbXphTTBDdE1UTmtidzlxWS1lVklqSmFZ?oc=5",
-   "source": "Libération",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T11:02:22.000Z"
-  },
-  {
-   "id": "dff0d3f9cf92",
-   "cat": "monde",
-   "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-   "summary": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.",
-   "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-pilot-lwcp/04dc-pilot-lwcp-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T10:48:16.000Z"
   },
   {
    "id": "b06e9377c210",
@@ -1616,15 +1781,15 @@
    "date": "2026-12-05T10:04:08.000Z"
   },
   {
-   "id": "cc63e92f2fe1",
+   "id": "a33567c427c1",
    "cat": "monde",
-   "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-   "summary": "Legacy environmental organizations lobbied furiously against a bipartisan law to fast-track energy projects, only to see longtime allies fall away.",
-   "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-   "source": "NYT Politics",
+   "title": "Fact-Checking Trump’s Statements on A.I.",
+   "summary": "The president has overstated the United States’ lead on artificial intelligence globally and enthusiasm for data centers at home.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+   "source": "New York Times",
    "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T10:02:34.000Z"
+   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-factcheck-pczk/dc-factcheck-pczk-mediumSquareAt3X.jpg",
+   "date": "2026-12-05T10:02:30.000Z"
   },
   {
    "id": "22c6ab63745b",
@@ -1707,7 +1872,7 @@
    "id": "3b5e799770fc",
    "cat": "monde",
    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-   "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+   "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "lang": "en",
@@ -1737,28 +1902,6 @@
    "date": "2026-12-05T08:30:07.000Z"
   },
   {
-   "id": "2da85b08bcf6",
-   "cat": "monde",
-   "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-   "summary": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
-   "link": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05xp-nvidia-takeaways-ghwp/05xp-nvidia-takeaways-ghwp-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T08:22:37.000Z"
-  },
-  {
-   "id": "b38762c44895",
-   "cat": "monde",
-   "title": "Au Pakistan, au moins 5 morts dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan",
-   "summary": "Le gouvernement de la province pakistanaise a fait état de la prise en otage de 30 personnes, parmi lesquelles figurent des étrangers. Selon les autorités locales, trois assaillants ont péri, et l’opération de secours est toujours en cours.",
-   "link": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/05/215/0/4032/2016/644/322/60/0/42ae0a2_upload-1-uazt3cdiaz8t-ap2376900372177202.jpg",
-   "date": "2026-12-05T08:05:22.000Z"
-  },
-  {
    "id": "175cb164b389",
    "cat": "monde",
    "title": "L’armée iranienne affirme que le crash du F-16 américain, dont le pilote a été secouru, a été causé par le tir d’un « autre avion de chasse américain »",
@@ -1770,50 +1913,6 @@
    "date": "2026-12-05T08:00:49.000Z"
   },
   {
-   "id": "555f7c84fba4",
-   "cat": "monde",
-   "title": "Donald Trump nomme Mike Waltz porte-parole de la Maison-Blanche, après le passage éclair de Katie Zacharia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYlhBdFJvZExpUFRtNkVpNWJXTlpLYTN1YlJEd0tIb0JmZ09lWEk2NlVJTFoyczVGMGR5ZkMwY0xGaTdmTDlWdWdWa0JqRXNqU1JrUmNObV93M2hDdjF2Q2JuQVBRemdlQmh1U3Q5bFhLeUtna0R4OVk1MnRXY0hPYlc4SmVqeFpjbVRyQ1BEbGRHTXNqNWl0Y0E0RTMyb1B6S0NpcjRjWmZ3aGplMW5ZcnA2V0ZLaDdMWUhWNUQ2U2lEUmo3T3drcm9aUHJad2R1TXotek1FZzlWTHFUdHVNV2tSQmNPR0JDeGtHTWF0bDNJTFZFYl83N1BXQmVvU2dkRUFSUXJxek16aDNDbjUxc09kODdERk9KZnV4WXh3aWJqMEx5?oc=5",
-   "source": "Le Parisien",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T06:45:12.000Z"
-  },
-  {
-   "id": "dfe3db56a969",
-   "cat": "monde",
-   "title": "États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd3NTdHZudmRXN2JQaWZDOUlXMU5IdkluME9IV3pYZ1FGOGQ2QWVZZzJmNGdlVW9VbzFtbnh2M00zWWgxc2xXbUh4YmpYX2M4ZFN0d1NsNkFhMUlBXzk2ckg3YUEzdmp4Q0I0VGJNb05qd2p2U2tiVjlOcVhFbTNPSTVLdGVFeG96c3ZPUFB3Rm9GUHp1MXNEVjJ3RFBNS28xWlc2RU9fdkF4RTVaYUpjQkdkMlBhUlVnR0Y1V0JVaVlCVUstMTZ1UWlFZEVTZw?oc=5",
-   "source": "RFI",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T05:58:05.000Z"
-  },
-  {
-   "id": "569acfffa97e",
-   "cat": "monde",
-   "title": "Un réseau arabo-kurde de passeurs de migrants par la Manche démantelé",
-   "summary": "Onze personnes ont été interpellées en France, au Royaume-Uni et aux Pays-Bas, après une enquête qui a révélé un trafic piloté en partie depuis une cellule de prison française.",
-   "link": "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/04/314/0/3774/1887/644/322/60/0/4766f97_ftp-1-thl957ne3tg0-afp-d9jq667.jpg",
-   "date": "2026-12-05T05:49:54.000Z"
-  },
-  {
-   "id": "55d0d90b9804",
-   "cat": "monde",
-   "title": "Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945",
-   "summary": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, doit être exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre mondiale, dont les leçons semblent avoir été oubliées.",
-   "link": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/03/725/0/6500/3250/644/322/60/0/300aab0_ftp-1-23wouobg8qhc-2026-12-03t174932z-1587696211-rc2h0paorin5-rtrmadp-3-usa-military-execution.JPG",
-   "date": "2026-12-05T05:30:05.000Z"
-  },
-  {
    "id": "ffd2289f66cb",
    "cat": "monde",
    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
@@ -1823,17 +1922,6 @@
    "lang": "en",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
    "date": "2026-12-05T05:25:10.000Z"
-  },
-  {
-   "id": "e77b50f564f8",
-   "cat": "monde",
-   "title": "Donald Trump nomme l'ambassadeur Mike Waltz porte-parole de la Maison Blanche",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS2pYRnh4VzRteUJuTlhUQkRKUVdGNGZoMnlkMmcyMU82Ym80Q2JkZkVmQUJmRUNJeFdWc2dWVXFvUkMteTZSQkpSUWQxQVVkSXg5M1Q5eXNjZUllVVlESDhrUFdBb2Zjck5DV0J4SFk0cFEteTlCdE9wTHY5cjM0M053VjItX3JvRUxGc1BhY3VoeHVKMDdLa05ESWZOWTlBNHlEVkpWaktDMDNaQ3BsU1JtWHY0NnNmVlROMzQ2T01ldUE4VXpQejVkNkx6cGktY25TYg?oc=5",
-   "source": "France 24",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-05T05:17:31.000Z"
   },
   {
    "id": "c4563a69cf77",
@@ -1869,34 +1957,12 @@
    "date": "2026-12-05T03:44:06.000Z"
   },
   {
-   "id": "e8759160909e",
-   "cat": "monde",
-   "title": "Fort Hood Execution Resurfaces Pain for Survivors and Victims’ Families",
-   "summary": "Former Maj. Nidal Malik Hasan is scheduled to die by firing squad on Saturday for the 2009 mass shooting. Some survivors and families of the slain plan to watch, while others just want to move on.",
-   "link": "https://www.nytimes.com/2026/12/04/us/fort-hood-hasan-survivors-families.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-execution-victims-zhtm/04nat-execution-victims-zhtm-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T03:29:47.000Z"
-  },
-  {
-   "id": "c6d30e2aae52",
-   "cat": "monde",
-   "title": "Chi McBride, a Versatile Actor Across Film and Television, Dies at 65",
-   "summary": "McBride had a star turn in “Hawaii Five-0” and appeared in numerous popular TV shows across his decades-long career in Hollywood.",
-   "link": "https://www.nytimes.com/2026/12/04/us/chi-mcbride-dead.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02xp-mcbride-jfwb/02xp-mcbride-jfwb-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T03:17:05.000Z"
-  },
-  {
    "id": "64820429ad88",
    "cat": "monde",
    "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
    "summary": "Speaking to a hawkish audience a month after his party’s midterm elections losses, the president said that in the Iran war, the United States could “finish them off whenever we want.”",
    "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-   "source": "New York Times",
+   "source": "NYT Politics",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-trump-hzpw/04dc-trump-hzpw-mediumSquareAt3X.jpg",
    "date": "2026-12-05T03:11:56.000Z"
@@ -1924,28 +1990,6 @@
    "date": "2026-12-05T02:32:18.000Z"
   },
   {
-   "id": "e01a0ba43e26",
-   "cat": "monde",
-   "title": "Justice Dept. Ends Review of Mississippi Sheriff’s Office Accused of Torture",
-   "summary": "The civil rights investigation into the department with a self-described Goon Squad of deputies had been one of the few that continued under the Trump administration.",
-   "link": "https://www.nytimes.com/2026/12/04/us/justice-dept-ends-review-of-mississippi-sheriffs-office-accused-of-torture.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2025/12/29/multimedia/04LIF-DOJ-Rankin/00lif-ms-aycock-btch-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T02:25:57.000Z"
-  },
-  {
-   "id": "c0c51dd218e3",
-   "cat": "monde",
-   "title": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
-   "summary": "The detail about Jensen Huang’s security clearance sheds light on his access to government information.",
-   "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-huang-clearance-vmtz/04dc-huang-clearance-vmtz-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T02:09:29.000Z"
-  },
-  {
    "id": "0d9f08d943c0",
    "cat": "monde",
    "title": "Billie Holiday, légende du jazz condamnée pour détention de drogue en 1947, graciée à titre posthume par Donald Trump",
@@ -1955,50 +1999,6 @@
    "lang": "fr",
    "image": "https://img.lemde.fr/2026/12/04/238/0/2912/1456/644/322/60/0/3a37da2_ftp-1-inlqrafzytls-3627698f6c654c0b8fe8eff6cdadfa12-0-296b7b2e18434757baaa398caaf6adf3.jpg",
    "date": "2026-12-05T01:48:08.000Z"
-  },
-  {
-   "id": "64647fcfa084",
-   "cat": "monde",
-   "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
-   "summary": "President Trump blasted as “cancel culture” a vote by Orange County leaders to remove the film star’s name from the California airport.",
-   "link": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-wayne-fmkg/04dc-wayne-fmkg-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T01:35:26.000Z"
-  },
-  {
-   "id": "bfeb9681ff06",
-   "cat": "monde",
-   "title": "Second US judge blocks Trump's plan to build giant arch",
-   "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-   "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e12/live/3a464990-b4f8-11f1-947c-4906c0564be0.jpg",
-   "date": "2026-12-05T01:32:05.000Z"
-  },
-  {
-   "id": "6742497ed332",
-   "cat": "monde",
-   "title": "Ericka Lomick Barred From Texas House Over Felony Conviction",
-   "summary": "The Democrat, Ericka Lomick, won a State House seat despite questions about her eligibility. The Texas secretary of state said she cannot serve.",
-   "link": "https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-texas-felony-rep-1-gbmz/04nat-texas-felony-rep-1-gbmz-mediumSquareAt3X.jpg",
-   "date": "2026-12-05T01:24:56.000Z"
-  },
-  {
-   "id": "32f5241fb88c",
-   "cat": "monde",
-   "title": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
-   "summary": "A Navy officer was excused from a jury at Guantánamo Bay after saying a canceled Pentagon plan to livestream the execution hardened his opposition to capital punishment.",
-   "link": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-coletrial-jkgh/04dc-coletrial-jkgh-mediumSquareAt3X.jpg",
-   "date": "2026-12-04T23:40:13.000Z"
   }
  ],
  "ai": null
