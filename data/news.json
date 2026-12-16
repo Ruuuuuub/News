@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:26:53.357Z",
+ "updated": "2026-12-16T02:55:19.326Z",
  "categories": {
   "ia": {
    "label": "Intelligence artificielle",
@@ -16,10 +16,21 @@
  },
  "counts": {
   "ia": 60,
-  "finance": 53,
+  "finance": 55,
   "monde": 60
  },
  "articles": [
+  {
+   "id": "783c43f0a03b",
+   "cat": "ia",
+   "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+   "source": "WSJ",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-16T02:50:08.000Z"
+  },
   {
    "id": "244b9197c2f1",
    "cat": "ia",
@@ -51,7 +62,18 @@
    "source": "The Guardian",
    "lang": "en",
    "image": "",
-   "date": "2026-12-15T23:04:00.000Z"
+   "date": "2026-12-15T23:19:00.000Z"
+  },
+  {
+   "id": "cc174421d3ab",
+   "cat": "ia",
+   "title": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5",
+   "source": "Snell & Wilmer",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-15T23:03:45.000Z"
   },
   {
    "id": "ae1288cfa9a6",
@@ -63,17 +85,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-15T23:00:27.000Z"
-  },
-  {
-   "id": "cc174421d3ab",
-   "cat": "ia",
-   "title": "The AI/SI Patchwork: What Employers Need to Know About Emerging State Laws Governing Artificial Intelligence and Super Intelligence in the Workplace",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVmNBeWIwRTNNMnhhelk0R2MwTlh6bXBqMlA2dmYtRFFNMG9yck5xTlNRZEM0MHlURGhxUkhxVWpZVUp2c0lvaVIyUDBDazZpamNLTG9Hb1VMVE1nTjlRSXlOUldkU3QzRFk0RUtXWHd2eE9va1ktN1N0bTZZNmZfeHNId1hBUUlLVEFsaVM1MjMycXNNOVBJdFdqZGo0WXVqUmt0VlVpLUpOamJfdjRlbHlzbEdMQ2RrWVUwWnhPaUpsZGVOZkxWdXBlRU5xNGw0U24wLWpUNlJ2T3ExTnQtTlNjbTZ6V190Q1ZvdE9QTHNuT3g3MEx5OXZacjBpejdwT2RmZ3dPeEpSeDRaSnJV?oc=5",
-   "source": "Snell & Wilmer",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T22:59:57.000Z"
   },
   {
    "id": "141e7e7ee572",
@@ -98,17 +109,6 @@
    "date": "2026-12-15T22:40:00.000Z"
   },
   {
-   "id": "5f932b4523bb",
-   "cat": "ia",
-   "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHZWenJTN3ZWZVYzeXg5RkRtQThYWV9Rbk5sMTBrNW1qOEJuRlluNGJwRkdEQ185X3k2ZXBrMFdfVUgzMGxOTVJHZkhHMExhNUFDMXZTZm5qRmRmUERwOW5USUxWN1p5Wk9qUGdRc1FMd3pPbWh1VGhIOTZUR1B2RnRsVGR0dFQyYzNuVlhiQW5KWFhSZ0htZW5rMWpPUQ?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T21:52:01.000Z"
-  },
-  {
    "id": "940236a6ee9b",
    "cat": "ia",
    "title": "Gemini’s computer use is now free on Mac",
@@ -131,6 +131,17 @@
    "date": "2026-12-15T21:34:10.000Z"
   },
   {
+   "id": "1e56a49f686c",
+   "cat": "ia",
+   "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGUtNHBYSUZyel9OOVJ3TVowanFJR3dURXZzVVdlRWR4eUpvbjZFdW9CRkFNRzcyMklUdkUxbWJKZjB4MFZrOXBiWlJockw1LWwtZXM1VlFnSVBGdWFpMkJBSHg4aUI0ZVF1NEs2TloyWDlKellEQmFmXzRDaUtEdXRiZmpuYlV1dEI5dlFHWmVSLU9heHZCWTQwcFZXem1xdXNzMnNxT0lsTTBjNlJVS1FKVks?oc=5",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-15T21:32:01.000Z"
+  },
+  {
    "id": "4c8e7aa07bec",
    "cat": "ia",
    "title": "The New York Times reaches AI licensing deal with Google",
@@ -145,23 +156,12 @@
    "id": "14dc9c220960",
    "cat": "ia",
    "title": "A new kind of cyberattack is targeting coding agents",
-   "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
    "source": "TechCrunch",
    "lang": "en",
    "image": "",
    "date": "2026-12-15T20:49:47.000Z"
-  },
-  {
-   "id": "9e7b7fbd964f",
-   "cat": "ia",
-   "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xTzNUUkx6cjN5MndSY2IzdTlmU05HcWd4QlJ2YzczZGlBUlpVNjNfQ1ZwVDk3ZlByZmxvenY5ODU2bzNCYU92UlloOG43bU9EazZydTBVZw?oc=5",
-   "source": "UN News",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T20:41:26.000Z"
   },
   {
    "id": "167c2dec5d88",
@@ -186,6 +186,17 @@
    "date": "2026-12-15T20:28:45.000Z"
   },
   {
+   "id": "23b08a28262e",
+   "cat": "ia",
+   "title": "OpenAI Wants A Federal Agency To Limit How Powerful AI Can Get",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDZsc3VSa3AwazhtcV83S2VfeGJOOGlWeWtrV1pIS0laNEpfNjVtQWh5cFNERXVYeVVJZzIxeWlsRzliME9KNGxmYXVHYkxha0hnc1JBU3g4YU9sd21PWVJJaThkZEI0MVV6d3dpVVlWaUNrYThKQ3JxQmlwVC1ZaHdWMGs3RHFhdGhpWHdtX3dqc2kzNzRhOGZHcGVGVVR2SURrcklQMA?oc=5",
+   "source": "Dallas Express",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-15T20:17:47.000Z"
+  },
+  {
    "id": "f862ae6f20a7",
    "cat": "ia",
    "title": "Five Things Congress Needs to Know From Howard Lutnick",
@@ -197,17 +208,6 @@
    "date": "2026-12-15T20:17:13.000Z"
   },
   {
-   "id": "8c6e498ece8f",
-   "cat": "ia",
-   "title": "Jouets dotés d'IA: désormais présents au pied du sapin, ils inquiètent les spécialistes de l'enfance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMW9mdVhkWFR4aFJJX09LUlFTdlpXZUFiWWhxc0wySHlwOHNSQWdYSFUtdzZVaHpsMXFOQUJQamRaZ1ZCdmZ5dEFuM0V2ams1SnJLWUhoajhrVVZQb3BoSlNId1czclJuQnhyYUhvMHMwOUtJc09IRko5bDZ3UXpISWZsZ0k3M0l4eGlOR0xvdExpSEhCZlgtLUd4aHNTc3JzVzlTbk5nZkppbHdySzg0bURYbnNUVFJJTlZ4all2R1NmdVNLQU54RGw5OGxSVkN4WFJwWWFfQlJZQzd4UGtFbVpnZW1qQQ?oc=5",
-   "source": "tv5monde",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T20:13:00.000Z"
-  },
-  {
    "id": "d7c8c6b17e46",
    "cat": "ia",
    "title": "Au G20, commerce et intelligence artificielle au cœur de la deuxième journée",
@@ -217,6 +217,17 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-15T20:08:31.000Z"
+  },
+  {
+   "id": "d6c8a9ce4464",
+   "cat": "ia",
+   "title": "Intelligence artificielle : sommes-nous en train de franchir un nouveau cap ?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnZFd1RjZm11QnNOTWRkUURtNW9XeE9LazloOWVxSFRtQXNHdmE4TzdaaUxCUktwVjJOSHl4R3ItMG92Zk1rQ2pFRlhHYS1UWURzREtlMEZWaW5ieWhFUHlVY1FYT0ZsR3lrdVJrNm9NY05pa3V4Q19MNUFyd282RC12U2RyOHNPWmhCZFFyNm5JekJpdHI5Tl9PaWwxNlZkNW5iRmtjN2Y2bmI4?oc=5",
+   "source": "JeuxOnLine",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T19:57:00.000Z"
   },
   {
    "id": "ecc8725b19e2",
@@ -241,17 +252,6 @@
    "date": "2026-12-15T19:48:51.000Z"
   },
   {
-   "id": "99e201dc6da1",
-   "cat": "ia",
-   "title": "Donald Trump s’oppose à une régulation mondiale de l’IA, estimant que la tâche revient aux pays « vraiment leaders",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLUIzZEZvTlluZVVGMVY0bVRmTERxdzFtM1l0cUV0UnNqczFENVo2SUd0TDhMNFp5bEp5NUJWV1BGVmJGN1hCSmJ5OUpJWUxWN3ZfOG9pZTd1RlZuemJRY2J4SGhhWXNvSnMzdk1pQXNmNUJYMXh3WUdOQ1hwUkJPRGtadWpMd2U3M254alkwSXZDVVo3Ul9zMW9WMVh5U2JvUVBzTFRMdTNqMDFZUDNtTnJ3b2F2SE1VUExrV3l2bFVYQlFWNUtOWEtTazVwSzZVN0ZGS2Z2LTR1b2NpalRXT0Z3ZEFJZXh4bG41MUR6M1c2UXd6eFhOOXFJSDJ6T1ByWXo0WG4zU243akkzcGlQTzhwbW5OZXZuUHpj?oc=5",
-   "source": "Le Parisien",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T19:40:36.000Z"
-  },
-  {
    "id": "16432d2da90e",
    "cat": "ia",
    "title": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
@@ -261,6 +261,17 @@
    "lang": "fr",
    "image": "https://img.lemde.fr/2026/12/15/148/0/2047/1023/644/322/60/0/da2167a_ftp-1-e5ybh4aqxpsl-afp-e2ja6kv.jpg",
    "date": "2026-12-15T19:05:55.000Z"
+  },
+  {
+   "id": "1394fa0191ad",
+   "cat": "ia",
+   "title": "Intelligence artificielle : le français UPLIKE lance une nouvelle version de Chatbot GPT",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSF9rMlhBOWpKV0l4cE9ycDdyUGJDVXdISUpqMXNIMmtUV3JkeW1ZYXZTTXUtUERnQnV2b3NBS09mN3VQX25WMUFuMTg3NGxpRHA2dmhLMWUxb2hiU2pyLTdjeE8tVS1ZcmtqcmFTWF9ETUJZbTdJY1VsNDVYV2VaTzJLaEhLeENnRlozeHNlbTJHamVxZWU2WGx1UUlHYWNMdW96YVZLTWhFeEk?oc=5",
+   "source": "Revue économique de France",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T19:01:12.000Z"
   },
   {
    "id": "4afa42db7b1f",
@@ -395,17 +406,6 @@
    "date": "2026-12-15T16:46:04.000Z"
   },
   {
-   "id": "1d74788f4ae8",
-   "cat": "ia",
-   "title": "CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGdVTHJuWGpBT3BIaVRaTjlnWXQyTW5QRmw4V2wxV3Rqc3R5STFmUl9YZ1h4d1JobjdDOXdaVEdMZm1BYkdkMG4tNng5Y3ZGZ1NDU3RldVN0UF9RX2ptRzZLaWppa3NHZ2NUY1NEVEVhOWZoVEpqTHlVeGxZTjRYMENQMzBONnFLd29LNFNXaGswa0NEeFhlS2xrbnJ3OG9mMmthUHIyeDFBUHRMV1lhNlVyYkZPbmhlM1Y0Z0N6MA?oc=5",
-   "source": "Inside Privacy",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T16:38:08.000Z"
-  },
-  {
    "id": "25b145ea9c7a",
    "cat": "ia",
    "title": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
@@ -494,17 +494,6 @@
    "date": "2026-12-15T15:00:11.000Z"
   },
   {
-   "id": "707ac4fa5f02",
-   "cat": "ia",
-   "title": "The singularity has started: evidence for the major AI shift in 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOURrSnM4QnJsZzlvU0p3c2FWSFpyeUFMYWJFMnlPY1JEelZRWWFEdkdINlJsajlOWEFtREg5YTdCUWZBSXFZMDF2amtRUWhMNU5tX1lvM05pSFRDM2lPYi1feFR4WU5vNmc0eGhmVEwySFhRSFpJLXVNbmIzMUtvN2Fta3pPczNaZ0lhTFl3?oc=5",
-   "source": "Bruegel",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T14:44:04.000Z"
-  },
-  {
    "id": "bc75cc647434",
    "cat": "ia",
    "title": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
@@ -547,6 +536,17 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-15T13:30:03.000Z"
+  },
+  {
+   "id": "989205f65a60",
+   "cat": "ia",
+   "title": "Anthropic vs. Alphabet: Which Is the Better Artificial Intelligence (AI) Stock to Buy for 2027?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWZXc0tEOUROZHJLYkJxeHExaThUNHFrSWZhSXdBQS1CVldvdmVpemlkaFM0TEJjUENSRzNoQUVjZWZNSE5IY05FUG9uVER0bDdhNnpBSUNCVW1sMU9pU0p5UkM0Um1jZWhqZGhueld5WTFzSFJEakVzalNPUURldWd3cUQ1bVFhN3FUZXVzYUMyR0hhUlFyU2N1eEhBTnlYT3lfRmVaUk5hSHVQeVg2LTZ0SWt4dlU2M0hfZ0pnemw1TjRzYTdBajFadHdyUQ?oc=5",
+   "source": "The Motley Fool",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-15T13:22:02.000Z"
   },
   {
    "id": "0ce5f23beb5a",
@@ -681,6 +681,50 @@
    "date": "2026-12-15T08:00:00.000Z"
   },
   {
+   "id": "9cd5b2eed579",
+   "cat": "finance",
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-45827509",
+   "date": "2026-12-16T02:30:00.000Z"
+  },
+  {
+   "id": "6d8f48c8eb99",
+   "cat": "finance",
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "summary": "“My career was in finance, so I am savvier than many about money.”",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-49276467",
+   "date": "2026-12-16T02:15:00.000Z"
+  },
+  {
+   "id": "a4a57f2ad2e4",
+   "cat": "finance",
+   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+   "summary": "The final tally of his estate reads much like his investment decisions.",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-69082425",
+   "date": "2026-12-16T02:00:00.000Z"
+  },
+  {
+   "id": "11cb9947be53",
+   "cat": "finance",
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "lang": "en",
+   "image": "https://images.mktw.net/im-88850361",
+   "date": "2026-12-16T01:35:00.000Z"
+  },
+  {
    "id": "bd28d21d3296",
    "cat": "finance",
    "title": "Tesco plans grocery deliveries by drone",
@@ -712,39 +756,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-15T23:45:19.000Z"
-  },
-  {
-   "id": "a4a57f2ad2e4",
-   "cat": "finance",
-   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "summary": "The final tally of his estate reads much like his investment decisions.",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-69082425",
-   "date": "2026-12-15T23:45:00.000Z"
-  },
-  {
-   "id": "6d8f48c8eb99",
-   "cat": "finance",
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "summary": "“My career was in finance, so I am savvier than many about money.”",
-   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-49276467",
-   "date": "2026-12-15T23:31:00.000Z"
-  },
-  {
-   "id": "11cb9947be53",
-   "cat": "finance",
-   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-   "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "lang": "en",
-   "image": "https://images.mktw.net/im-88850361",
-   "date": "2026-12-15T23:07:00.000Z"
   },
   {
    "id": "fb8392ef6d4e",
@@ -824,15 +835,15 @@
    "date": "2026-12-15T21:07:24.000Z"
   },
   {
-   "id": "a6fd109c15a1",
+   "id": "5e99e06d4a06",
    "cat": "finance",
-   "title": "A blood test that screens for several cancers could soon be covered by Medicare",
-   "summary": "The Galleri test just received approval from the Food and Drug Administration.",
-   "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-   "source": "MarketWatch",
+   "title": "How to Turn $20,000 Into Reliable Passive Income With These 4 Dividend Stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUlLSENBdUU5bnp4Q3o0NTRFQUVKeVZZdjlUUjV3QjdJemZZODRqbjM3U3piNW5IaUxJTmo4eWd3V01tOHo2UlVUOXBOZTZRMXBwVnRtT2ZwWV8zNmxmZDJEeWFvM1VKNjdsQmpTUDBZM1hWSlYtMHB0eDdnZldjcUtLUGZPS1dMVVJweWhIZ0o5TEFlSXlubw?oc=5",
+   "source": "Yahoo Finance",
    "lang": "en",
-   "image": "https://images.mktw.net/im-17519576",
-   "date": "2026-12-15T21:07:00.000Z"
+   "image": "",
+   "date": "2026-12-15T20:47:42.000Z"
   },
   {
    "id": "5451871e3d9a",
@@ -989,6 +1000,17 @@
    "date": "2026-12-15T14:06:38.000Z"
   },
   {
+   "id": "3bb8d3d4d725",
+   "cat": "finance",
+   "title": "Tuesday’s Top Analyst Dividend Stock Calls From Wall Street: Apple Hospitality REIT, Digital Realty, DTE Energy, Tyson Foods and More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0JLV01zZnhJZkdzWlY5MVU4RU5rVHBLcDhLcVN2MWZZd3BxMjdwWnJQcDRQbl9OWXdwcVN4SGpSYUlzVlZrNGVlaFpKX0lOSDdHeERoX1lfRUduQTF5SWJsZmZuaXVodHlIS21GcXdlUExFRWg1UEJ3c2JCZWx6aXc1cXhBOUxzOWoydE1Xbk5RY2VWbk9tWjZZN3NOMkFC?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-15T13:51:17.000Z"
+  },
+  {
    "id": "8dba68b1b359",
    "cat": "finance",
    "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
@@ -1022,17 +1044,6 @@
    "date": "2026-12-15T13:07:23.000Z"
   },
   {
-   "id": "8f53a52a3b28",
-   "cat": "finance",
-   "title": "Les marchés financiers thaïlandais seront fermés mercredi pour cause de jour férié",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRU5LdXpsZFpfUlIzTWN5OG85MmoyN2VrZ2FrQ1pxdnp4SGg0bzZEbU1rSUZjOU4wM0VIdFRoa2tVVEswdXFUSmc5ZUVrUVJHQkMxakZJekZ5eWx1aTAtQlZqRUcwek8xc3ZqMEk1LUhzbi00N2wyalFpSGFnY2FpaHh5T1VtNmdSWTFxWEdEM2JuWEpPOUtJWHRyTDB1MmZxQlRvNVFMRlJqdEROSXpiaV8weGlyVjNuM1BHNlRzV0FxUm5oMHNrZ1hLS3BJZE1rYXNPRjM0YWc5dw?oc=5",
-   "source": "Zonebourse Suisse",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T10:05:38.000Z"
-  },
-  {
    "id": "b0d35f3b592c",
    "cat": "finance",
    "title": "Wall Street Is Witnessing Something It Hasn't Seen Since 2007. History Says Stock Investors Should Pay Attention.",
@@ -1042,17 +1053,6 @@
    "lang": "en",
    "image": "",
    "date": "2026-12-15T10:05:02.000Z"
-  },
-  {
-   "id": "974bf7896d3c",
-   "cat": "finance",
-   "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUG5fMDhlZVVBV0NLSUVCc1dnTEJ0UWFrbXhFR2MxcGVkc2NIMS02ZGE0aVc3MTg2NHlYSi1ZWE9MeTE5NDB4b0FUSFJMWW5wdmxSeUMxR0dlVlhVa3pwOHV5Szk4NnM2YXlDRjB3Y3FJMEs2REtYSXhjOGl3VmlVRmpseEtESDBjZWtrdTM3SjJMRTFIMXc?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "image": "",
-   "date": "2026-12-15T09:26:01.000Z"
   },
   {
    "id": "8db9739fd155",
@@ -1119,6 +1119,17 @@
    "lang": "en",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
    "date": "2026-12-15T02:21:05.000Z"
+  },
+  {
+   "id": "28f4d2be3ca1",
+   "cat": "finance",
+   "title": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "source": "BFM Bourse",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T00:08:23.000Z"
   },
   {
    "id": "612b7db65a29",
@@ -1242,6 +1253,17 @@
    "date": "2026-12-14T11:00:00.000Z"
   },
   {
+   "id": "d3c4d2c09f2c",
+   "cat": "finance",
+   "title": "CAC 40: De bonnes dispositions avant la BCE, la BOE et la BOJ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHl6ZHd2Mmk2N1pNNVdwWk9PZTQ1UjRQNmFvMXFnMHl1X2x4M2hLUU9LakEyX0dnYU02RE9BcVlzaFdtb1ZJbkJYQldwUHNJc0lRa0tYQW1SVXNhV1RuUEM0NUE4QVZJeEtJTnRRRVNDaU9uSlBoNVBmNVRRZXNTOGpFdUw1SGw5bmdoN0RfanZneXV5UjFoYWVJdzJvZHRvNjhwaXZzS1YzX3hsTERfcEhPUQ?oc=5",
+   "source": "Zonebourse",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-14T10:06:30.000Z"
+  },
+  {
    "id": "c9dba096c72d",
    "cat": "finance",
    "title": "CAC 40 : la Bourse attend au tournant l’Assemblée nationale et la BCE, les actions liées à l'IA à surveiller",
@@ -1264,6 +1286,149 @@
    "date": "2026-12-14T09:05:08.000Z"
   },
   {
+   "id": "f3518a6d4562",
+   "cat": "monde",
+   "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+   "summary": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-trump-top-bpjz/15dc-trump-top-bpjz-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T02:47:48.000Z"
+  },
+  {
+   "id": "e5b3a50dc4bc",
+   "cat": "monde",
+   "title": "F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma",
+   "summary": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.",
+   "link": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-howe-fbi-gbhc/15xp-howe-fbi-gbhc-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T02:35:08.000Z"
+  },
+  {
+   "id": "db111e78958d",
+   "cat": "monde",
+   "title": "Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him",
+   "summary": "Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-progressives-fkjq/15dc-progressives-fkjq-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T02:30:43.000Z"
+  },
+  {
+   "id": "492e03b9bbb4",
+   "cat": "monde",
+   "title": "Au Texas, les pom-pom girls des Cowboys de Dallas bataillent pour leurs droits",
+   "summary": "Véritables sportives de haut niveau, les « cheerleaders » de l’équipe locale de football américain dénoncent leur faible rémunération dans un milieu où l’argent coule à flots mais dominé par les hommes et une culture patriarcale.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/16/au-texas-les-pom-pom-girls-des-cowboys-de-dallas-bataillent-pour-leurs-droits_6822030_3210.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/11/22/252/0/4692/2346/644/322/60/0/9adeafe_ftp-1-ysgip1wqjggi-2026-11-22t164724z-511793084-mt1usatoday30424178-rtrmadp-3-nfl-tennessee-titans-at-dallas-cowboys.JPG",
+   "date": "2026-12-16T02:30:03.000Z"
+  },
+  {
+   "id": "f6d16432d657",
+   "cat": "monde",
+   "title": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+   "summary": "La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américaine, Renee Good, avait indigné le pays.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/12/15/434/0/5500/2750/644/322/60/0/42aed7b_ftp-1-8tlkuiyto6b9-2026-12-15t220023z-313201710-rc2pajac14p1-rtrmadp-3-usa-trump-minnesota-shooting.JPG",
+   "date": "2026-12-16T02:25:57.000Z"
+  },
+  {
+   "id": "9f4e9ccdc045",
+   "cat": "monde",
+   "title": "5 Takeaways From the G20 Summit",
+   "summary": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T02:13:49.000Z"
+  },
+  {
+   "id": "9b1cd0483df4",
+   "cat": "monde",
+   "title": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+   "summary": "His assertion came after world leaders said in no uncertain terms at the event that ending the war was the Russian president’s decision to make.",
+   "link": "https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-16T02:12:45.000Z"
+  },
+  {
+   "id": "9d5fb48077c9",
+   "cat": "monde",
+   "title": "House Revives College Sports Bill, but Its Fate Remains Uncertain",
+   "summary": "Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.",
+   "link": "https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-collegesports-zqmf/15dc-collegesports-zqmf-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T01:49:03.000Z"
+  },
+  {
+   "id": "c1f75987f348",
+   "cat": "monde",
+   "title": "« Trump commet une erreur politique » : en marge du G20 aux États-Unis, Lula multiplie les reproches à l’encontre du président américain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOEZic2MyVjBIVFNGWmhFUzNiaUpHazR4MDdaSTA0a3ozRk9sOVRnejJvTUxxSzdNZ3ZaRC01RUVsQ0pyV2NQLVpoaUphVHUybWR6ZmNQbXdYYnRTSmJzdlMwQmFKUHRLTzJudExLaHZmdjlDZnQtaU9GRGozdkxyR0ZtRjJ0VFpKdmd0MC1lbG5aeEp5MEFXTWQ5LWdpRHRNNzVqbzdtZDVwRDBiTlNYZEs0bEFhaElMZE11VnZxaElXOHpsU3k3RzBZSWZXWWVPWFNnTG9WanZBeThIbXBuRmJ3aF9QNW5YMnhzbHM0c3gtNlczcFNIcnFEdUY0eDBCS0haY3RUeHFzcVlmSTAzWDVRMW5LWlNpV0ZhRzFtcFVYUy1kd1dTWlVKZzh1WVp2MDR4Nw?oc=5",
+   "source": "Le Parisien",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-16T01:43:57.000Z"
+  },
+  {
+   "id": "39c244e75551",
+   "cat": "monde",
+   "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump",
+   "summary": "Le président américain a aussi estimé, lors du sommet du G20, que son homologue ukrainien, dont le mandat a expiré en 2024, devrait organiser sans attendre une élection présidentielle. Par ailleurs, sept personnes ont été tuées dans une attaque de missiles balistiques sur Kiev.",
+   "link": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
+   "source": "Le Monde International",
+   "lang": "fr",
+   "image": "https://img.lemde.fr/2026/12/15/520/0/6240/3120/644/322/60/0/70f92ab_ftp-1-ybncmyic4pu9-7cf39545490d47cd807473781e3a50e0-0-677ed179b961471eaa838a0b61a8a5bf.jpg",
+   "date": "2026-12-16T01:30:59.000Z"
+  },
+  {
+   "id": "170173f52398",
+   "cat": "monde",
+   "title": "Minnesotans React to Murder Charges in Alex Pretti Shooting",
+   "summary": "Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.",
+   "link": "https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-city-reax1-lfpb/15minn-charges-city-reax1-lfpb-mediumSquareAt3X.jpg",
+   "date": "2026-12-16T01:02:39.000Z"
+  },
+  {
+   "id": "94871f0f162a",
+   "cat": "monde",
+   "title": "Au G20, Pékin et Washington balaient l’idée d’un encadrement de l’IA",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaENuUGRBNkxUNmlrSFo0VEpVSmNpLUFqZjd2M3dBcjRmUEpLU3pRLUY0cnlfeVZ1WWtTQnVNVkZkTkdFR1duNEFhUTVPR1JoS1NucVhjcG9RRVFPOVM1aDZUR0JHU3lHd0pFQXpnUTBKRU04T0NXU3E0UlRkMW03U3RTNHplMTFFdDViQkdjUS1nTFlRcllUZ0psWGs?oc=5",
+   "source": "Le Temps",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-16T00:53:51.000Z"
+  },
+  {
+   "id": "06f320245610",
+   "cat": "monde",
+   "title": "A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting",
+   "summary": "Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.",
+   "link": "https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html",
+   "source": "New York Times",
+   "lang": "en",
+   "image": "",
+   "date": "2026-12-16T00:44:54.000Z"
+  },
+  {
    "id": "8d7057fd2d23",
    "cat": "monde",
    "title": "Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida",
@@ -1277,13 +1442,13 @@
   {
    "id": "02fa109916c2",
    "cat": "monde",
-   "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
    "summary": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
    "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
    "source": "New York Times",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
-   "date": "2026-12-16T00:12:23.000Z"
+   "date": "2026-12-16T00:12:24.000Z"
   },
   {
    "id": "16947dfe482b",
@@ -1294,7 +1459,7 @@
    "source": "New York Times",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-legal-tangle-wmjz/15minn-charges-legal-tangle-wmjz-mediumSquareAt3X.jpg",
-   "date": "2026-12-16T00:09:22.000Z"
+   "date": "2026-12-16T00:09:23.000Z"
   },
   {
    "id": "a74e7a38afa2",
@@ -1319,28 +1484,6 @@
    "date": "2026-12-16T00:03:10.000Z"
   },
   {
-   "id": "170173f52398",
-   "cat": "monde",
-   "title": "Minnesotans React to Murder Charges in Alex Pretti Shooting",
-   "summary": "Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.",
-   "link": "https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-city-reax1-lfpb/15minn-charges-city-reax1-lfpb-mediumSquareAt3X.jpg",
-   "date": "2026-12-15T23:57:54.000Z"
-  },
-  {
-   "id": "db111e78958d",
-   "cat": "monde",
-   "title": "Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him",
-   "summary": "Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.",
-   "link": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-progressives-fkjq/15dc-progressives-fkjq-mediumSquareAt3X.jpg",
-   "date": "2026-12-15T23:57:18.000Z"
-  },
-  {
    "id": "c5d18ec7a240",
    "cat": "monde",
    "title": "Why This G20 Summit Is Unprecedented",
@@ -1357,7 +1500,7 @@
    "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
    "summary": "The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.",
    "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
-   "source": "New York Times",
+   "source": "NYT Politics",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-kushner-putin-mgwf/15dc-kushner-putin-mgwf-mediumSquareAt3X.jpg",
    "date": "2026-12-15T23:52:48.000Z"
@@ -1388,23 +1531,23 @@
    "id": "7c514e92942a",
    "cat": "monde",
    "title": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
-   "summary": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet du G20 organisé par Donald Trump, a été signé par la quasi-totalité des pays membres. Il est par ailleurs précisé que « certains pays » ne se rallient pas au choix du président américain de parler de « superintelligence » pour désigner l’intelligence artificielle.",
+   "summary": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pas au choix du président américain de parler de « superintelligence » pour désigner l’intelligence artificielle.",
    "link": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
    "source": "Le Monde",
    "lang": "fr",
    "image": "https://img.lemde.fr/2026/12/15/0/0/6000/3000/644/322/60/0/d1d281a_ftp-1-rfslxbpriuej-2310076473.jpg",
-   "date": "2026-12-15T23:29:31.000Z"
+   "date": "2026-12-15T23:29:28.000Z"
   },
   {
-   "id": "06f320245610",
+   "id": "88f79deaa280",
    "cat": "monde",
-   "title": "A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting",
-   "summary": "Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.",
-   "link": "https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html",
-   "source": "New York Times",
-   "lang": "en",
+   "title": "États-Unis : un bébé de 4 mois tué dans une crèche par un raton laveur de compagnie",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdTlMSTBxTGIwWEZKdXlybUVfTXJLUFBrYnVQNEprU2NQVWlScm5BUmxuc3VTNWpoelVMdWhGMTlSMGxXbTh5dkR2Ty1PRXpXRTNaNnJWdkN3WV9QY3J3RnVOT1ZZOG5ZOTlNLUNCbDNaU3B1cHcwUERabjVjbDJWcGlPZlpyRkhMTW5EZXpSTGNtbFJ6VU1qUVBKZHVGSVBHMDlpUkpHOHI4UFZDSG1PRU5BSTJkVVg0N05JcncySmo0TVVPMG1XOGNSc2ZVRjlZVS02NFFTN09mYnp4dkFCUm1OaXBzU21MOVhhdG9jQ3BxT1pzWXV1Ylc2c1NWclo1SnAtTA?oc=5",
+   "source": "Le Parisien",
+   "lang": "fr",
    "image": "",
-   "date": "2026-12-15T23:02:13.000Z"
+   "date": "2026-12-15T22:49:11.000Z"
   },
   {
    "id": "01442eb14c06",
@@ -1412,7 +1555,7 @@
    "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
    "summary": "President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.",
    "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
-   "source": "New York Times",
+   "source": "NYT Politics",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-promenade-jpqc/15dc-promenade-jpqc-mediumSquareAt3X.jpg",
    "date": "2026-12-15T22:49:07.000Z"
@@ -1423,54 +1566,10 @@
    "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
    "summary": "It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.",
    "link": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
-   "source": "New York Times",
+   "source": "NYT Politics",
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/dc-comey-gkhq/dc-comey-gkhq-mediumSquareAt3X.jpg",
    "date": "2026-12-15T22:39:43.000Z"
-  },
-  {
-   "id": "059b6432e4ff",
-   "cat": "monde",
-   "title": "Tempête à Washington (Advise and Consent) d'Otto Preminger",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSndsSzVEbGZ0d2xleUw4NUEzdkRZSjZoTWU3emJwYWJLX1hRT3hFQzRCVjFwZ2ExejlsdHJOWUw5REdIek5VbzBiRzZvODJFUjJMNWx2d1RmVklmRFdPYW1nOUhxTlc1a2pXY2hSeURpYU1CeFJzVEVzbDU5ckdQZnRabzVPYVMtWnRDMEFwSEd6TEtiMkwxOXdqU1ZpelJPemZURWRORzY0UQ?oc=5",
-   "source": "Le Club de Mediapart",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T22:15:10.000Z"
-  },
-  {
-   "id": "3e3b3dc7a542",
-   "cat": "monde",
-   "title": "Why Haven’t There Been Charges in the Shooting of Renee Good?",
-   "summary": "State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.",
-   "link": "https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15minn-charges-renee-good-1-wtbq/15minn-charges-renee-good-1-wtbq-mediumSquareAt3X.jpg",
-   "date": "2026-12-15T22:13:43.000Z"
-  },
-  {
-   "id": "1393e6459077",
-   "cat": "monde",
-   "title": "Dashcam Video Recorded Slain Driver Olivia Kim Quinn’s Rage",
-   "summary": "A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in her death.",
-   "link": "https://www.nytimes.com/2026/12/15/us/im-going-to-kill-you-dashcam-video-recorded-slain-drivers-rage.html",
-   "source": "New York Times",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-sf-road-rage-bwjf/15nat-sf-road-rage-bwjf-mediumSquareAt3X.jpg",
-   "date": "2026-12-15T22:01:34.000Z"
-  },
-  {
-   "id": "1a2a44215cf5",
-   "cat": "monde",
-   "title": "EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev",
-   "summary": "Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi fait dix blessés, dont quatre enfants, selon le maire de la ville, Vitali Klitschko.",
-   "link": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/15/520/0/6240/3120/644/322/60/0/70f92ab_ftp-1-ybncmyic4pu9-7cf39545490d47cd807473781e3a50e0-0-677ed179b961471eaa838a0b61a8a5bf.jpg",
-   "date": "2026-12-15T21:22:48.000Z"
   },
   {
    "id": "8f2f3122124e",
@@ -1484,6 +1583,17 @@
    "date": "2026-12-15T21:12:54.000Z"
   },
   {
+   "id": "a03f41b98cd2",
+   "cat": "monde",
+   "title": "Deivid Washington, toujours invisible : David Weir prend sa défense",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZmxfTU9ZNmFKeDhnNWpzVHl3OWxsYk1HY1pxa2xUYlB3T2xiWGg4QTNpcmJ4R0twUnp2dHhneGNIXzJYQVZqMzJVS1NVSVE1VnVEYUF0eVJUVnI5WXIwaWtPdDdhVTlOLXZwRkRFUUN0aXBXaGcwOHQ0N0hJVXFNQmM1SkRpWE5EZ3pEWUl1MmhEZ04tbVNQTk5XaGZWeE1T?oc=5",
+   "source": "Alsa'Sports",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T21:06:14.000Z"
+  },
+  {
    "id": "7505b840100f",
    "cat": "monde",
    "title": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
@@ -1495,15 +1605,15 @@
    "date": "2026-12-15T20:59:16.000Z"
   },
   {
-   "id": "bea828232853",
+   "id": "38030decdec1",
    "cat": "monde",
-   "title": "États-Unis : un agent fédéral américain inculpé pour le meurtre d’un manifestant à Minneapolis",
+   "title": "États-Unis : un agent fédéral américain inculpé pour le meurtre d’un manifestant à Minneapolis en janvier",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa1diNF96bm5JSGxIWUtkb3Jfbm5WNDZKRFNETExST3R1aUJoLTVPZXJ0UktxUmlqdjFPTHVxMlRSdWVJdnR6LW9KZmdrT3R6VFppenIzNUFybjg5TFc4MWJMMVJ2ajRXcXY0YmJSOGlKbUlBczFLdVdSRlhWUldhaUIzT09tQ29QZXF4QUpMLVNNS0VMaE5GTmtMNzJiUFJwRUhsaWc2cjVWTlZtUHBiaWVQMktiY0Mwc2lEajI3UUt6RmZkNG9ITXUwVG1oTWlNM0wyclUxZ2dwYUtiM05wd2EwMWVOeDRrMllVWmJCRVlhSGFVX3dzLVhjeENLYjJ3MkpEWFpuYWxuLWlpRU5CUi1B?oc=5",
-   "source": "Le Parisien",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaldnNWc1cGtZcHdlM21qTy1JN3RVWmVBYk04LTVKck9IUE1aSzZFdFNoaUFkUG5iMnlsX2xuWmtvMGUtNHpzQ3hyc2lJcEo3bjlwWHVxVUFKekowWEJDbWRYamxBYWFwV2tnQmhZS0JBTWttbERXeXdtc2VGbkhZLWRkd0pIZTFEMlFLcW5ncVlBcF9Bb2lEMFV5c1pyOV9aaHlnMzJqWUdFaWstY1p6SVdFNDhBb01BUkxpNlgtbm16YkhLUGt6YnZDRUlxSko0Y2RBY2NQS29Hc3pKZnlVQWN0ZUQyQlVicS13Z2JyUEM?oc=5",
+   "source": "lanouvellerepublique.fr",
    "lang": "fr",
    "image": "",
-   "date": "2026-12-15T20:52:50.000Z"
+   "date": "2026-12-15T20:53:32.000Z"
   },
   {
    "id": "b3fb664d0cff",
@@ -1616,6 +1726,17 @@
    "date": "2026-12-15T18:11:50.000Z"
   },
   {
+   "id": "748c20957718",
+   "cat": "monde",
+   "title": "États-Unis: le golf de Donald Trump à Doral, au cœur du sommet du G20 en Floride",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc3M4T2hpdF8wNDNzUlhDWWViRkhKRzZ3MHFubzEzNC1VdjlBNkJTSXFlLVBJUnhZdDVGREQxZ2phVmZTaTNRT2Y5MkllZW9oNl81SmpteHNDcW0zN0VZYkprMlVvdDVCN09NQ3k0VTB6NF9ZV3dpZXljSFQ2aS1LazRlWjhqeVk2TWNZSWNVODY3YzFiLXRmTEJxLTdVU20yVzNfa2ZJUkRCeE9rdWFTcjQteVM2WGpEbm10bmRfOFdZeTNwWWE4R1lTMnN4cmxnNXl5V25HX0JuTWpndWhYN25Ma1VBVE9HdGhBelFCMG1HZTd1eTlKUzd3?oc=5",
+   "source": "BFM",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T18:09:17.000Z"
+  },
+  {
    "id": "5071823acf5e",
    "cat": "monde",
    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
@@ -1636,17 +1757,6 @@
    "lang": "en",
    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-ai-gfbw/15dc-ai-gfbw-mediumSquareAt3X.jpg",
    "date": "2026-12-15T17:46:42.000Z"
-  },
-  {
-   "id": "107f70ea9c3f",
-   "cat": "monde",
-   "title": "L’Ukraine, l’Europe et les États-Unis prêts à négocier avec la Russie à tout moment ; Merz évoque deux lieux p",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZGlNbUo1WENiWHFKODZxd3F2UDV3MFZJRFJSOTVyQTFGWFRWU1VDUEpKcmZDR3l1RjVtMnZFY2UxeldXa3lFVk1qTnp3dXVSMU1wX3BNRGgwMFBPNkVtUUxWQlNoTnlJZjhRaUhVNXhFTEhsT18ta0VCNHNnendIOFdyOWRyeTBDaUVoM1pzMUc1ZFE3WTVlUFRhclh5Vlp5bU9kTXM2TkN0cEVJbGtrU1ItMDVSRWtYTHo3ZnVueGMwVkhEWmNqejhPelRJdTVZaE1fUUthRU45QlgzRUwxT3BRb014TEpJbE5UbzJaYVdROGdZWFY4RWVB0gH_AUFVX3lxTE4zMHhoeUR0ZjZad1dfTllnWGhOVHd2MU5VQXlwQVhtX1BYSHZDUFBWeTBWdmVlWkJPcjFPUFYtbVlCZ0RGQ3dvVWYwcURrWFdod2VQRVpSNjVKWGFNbFhzZ05oMVBseGRYU1VVdXdMdkYzQ2NRUnFZOTJpMGNsdW02MnlIcWtRYjZXYzhlSkdudTNhcTQ0QklIenppcDk0SXUzdE9QTFA0MUxIdlNhQXN2c3NXcFdUcnBvQ2VqSFZ3Mjl0dFNJQTd2OWtXMlJ5cmU5WUpWM2J5dVBSV2VJRVk2aGsyTm5jNTlDUEo5YVh2UE5uQmdsVktHZEdDVHZIZw?oc=5",
-   "source": "Actualités Ukrinform",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T17:45:00.000Z"
   },
   {
    "id": "4d3cfa2d3383",
@@ -1693,17 +1803,6 @@
    "date": "2026-12-15T17:30:14.000Z"
   },
   {
-   "id": "96b5cb4693a9",
-   "cat": "monde",
-   "title": "États-Unis : les prix à la production baissent de 0,1 % en novembre sous l’effet de l’essence",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRHE1ckItWWdvUXdFaVYzWndJNXlWOC05bUtaQTVhdEcwNm11Ym10MWdQaGJOaWxySHFHVkhzUkh3UzZiZWRZT3BlaGs4eEJiLU1kNnhabzV1VDRyMkFuZmRmbWVGb2d6UFU3VXlsMl9oUGJDdDVwQmlNemhreHBtT3JlZVVyOTA0TVF1N1U3YWtHY3VOS3NTQnJjVDNJSXFld2Rsc0FOUXh2UVFpNXNvemtOUDNxS0Rnajd0bnNjRGczUzNIbXFFLXhINGxRd29pZ183NXBlUmM0WWxNWS1zZXJHWUNkQQ?oc=5",
-   "source": "Le Revenu",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T17:30:00.000Z"
-  },
-  {
    "id": "a25470a7fb7d",
    "cat": "monde",
    "title": "Route Trump : les États-Unis, la Türkiye, l’Azerbaïdjan, l’Arménie, le Kazakhstan et l’Ouzbékistan signent un accord",
@@ -1713,6 +1812,17 @@
    "lang": "fr",
    "image": "",
    "date": "2026-12-15T17:29:01.000Z"
+  },
+  {
+   "id": "78a30397c41e",
+   "cat": "monde",
+   "title": "États-Unis : Un agent fédéral inculpé pour le meurtre d’Alex Pretti",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYTNtTkVOZk1IN3JJbkdkbzZLeFRMb05TemRjVWpVbXlqVjNJU2MyRGctMzFlTUJrR3hfcV9WNEMxZ0Q1SGdncXJXTGJLeWRBSjQwM25tSncwbml1SkFIWkdBa0dMN296b2c2SDNselB3RkJJSWs0RWppQnZBUHhqdEZCeFk2ZDJ1VlU3NnpfRl8wdEhFUjBQLQ?oc=5",
+   "source": "Yahoo Actualités",
+   "lang": "fr",
+   "image": "",
+   "date": "2026-12-15T17:29:00.000Z"
   },
   {
    "id": "68694585004c",
@@ -1735,50 +1845,6 @@
    "lang": "fr",
    "image": "https://img.lemde.fr/2026/12/15/682/0/6000/3000/644/322/60/0/2a71983_upload-1-zehwntn5at0n-afp-20220925-32k46jj-v1-highres-ukrainerussiaconflictwar.jpg",
    "date": "2026-12-15T17:21:52.000Z"
-  },
-  {
-   "id": "abfc3b4ee56c",
-   "cat": "monde",
-   "title": "An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party",
-   "summary": "Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.",
-   "link": "https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15pol-dems-data-centers-qzlj/15pol-dems-data-centers-qzlj-mediumSquareAt3X.jpg",
-   "date": "2026-12-15T17:16:16.000Z"
-  },
-  {
-   "id": "e97ba0c4eca3",
-   "cat": "monde",
-   "title": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
-   "summary": "La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le droit à la déconnexion.",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/01/22/250/0/3000/1500/644/322/60/0/92d041a_upload-1-7szya89vh1l2-fond-8.jpg",
-   "date": "2026-12-15T17:05:59.000Z"
-  },
-  {
-   "id": "ae2c1f624351",
-   "cat": "monde",
-   "title": "Les militaires français de retour au Tchad après en avoir été sèchement expulsés il y a deux ans",
-   "summary": "Les armées française et tchadienne ont mené lundi un exercice aéroterrestre conjoint, illustrant le retour en grâce de la France dans un pays où le président, Mahamat Idriss Deby, se sait menacé.",
-   "link": "https://www.lemonde.fr/afrique/article/2026/12/15/les-militaires-francais-de-retour-au-tchad-apres-en-avoir-ete-sechement-expulses-il-y-a-deux-ans_6821881_3212.html",
-   "source": "Le Monde International",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/15/416/0/5000/2500/644/322/60/0/9f7694d_upload-1-kghcpimlgcqg-afp-20261013-d36f2fy-v1-highres-francechadpoliticsdiplomacy.jpg",
-   "date": "2026-12-15T17:00:03.000Z"
-  },
-  {
-   "id": "54b1b529b775",
-   "cat": "monde",
-   "title": "États-Unis : les prix à la production ralentissent plus que prévu à 5,7%",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGFvNXlFUWFvbGQ5QzhWR2FOR1NJRVF1MGY5MWdqdTFCZjdJNlp3R0dlZlVReDFSdXpHVnR0YTEzQmM2LUFNZU1lNV9KOTdfanpKU2d5cF9BRjB4bXNMY2pjTG1oSnhCUXhidmptdFBvWVJzUkNsMUExMEpUVGtMVXlrYVFLNjl5N1AzSkduWE42cEdtVGxBa1Fyd0Z1RGU3NmFvWTFHb19WUEtUYlZvc19GWTFSUDNqV3ljekFseHRvVU5mb0E?oc=5",
-   "source": "BFM",
-   "lang": "fr",
-   "image": "",
-   "date": "2026-12-15T16:43:23.000Z"
   },
   {
    "id": "500f1644e26a",
@@ -1878,50 +1944,6 @@
    "lang": "en",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/53c85a10-f874-11f1-aaf2-df08abe20933.jpg",
    "date": "2026-12-15T11:08:09.000Z"
-  },
-  {
-   "id": "b7180a615aba",
-   "cat": "monde",
-   "title": "Oklahoma town reels after police force quits following violent traffic stop",
-   "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg",
-   "date": "2026-12-15T11:00:17.000Z"
-  },
-  {
-   "id": "16b89749c8ee",
-   "cat": "monde",
-   "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
-   "summary": "A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.",
-   "link": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
-   "source": "NYT Politics",
-   "lang": "en",
-   "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-trump-pollution2-pgvj/14daily-trump-pollution2-pgvj-mediumSquareAt3X-v2.jpg",
-   "date": "2026-12-15T11:00:10.000Z"
-  },
-  {
-   "id": "98ce394e8223",
-   "cat": "monde",
-   "title": "Au Brésil, l’agro-industrie étend son influence, au détriment de l’environnement",
-   "summary": "Ce secteur, qui représente un quart du PIB national, a connu un essor spectaculaire depuis les années 1960. Le groupe parlementaire qui défend ses intérêts a encore gagné du terrain au Congrès lors des élections législatives du 5 octobre.",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/15/au-bresil-comment-l-agro-industrie-etend-son-influence-au-detriment-de-l-environnement_6821822_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "image": "https://img.lemde.fr/2026/12/01/1300/0/8064/4032/644/322/60/0/a288608_upload-1-wx2icjmedc17-2026-06-15t095529z-569726948-rc23jbant8t5-rtrmadp-3-climate-change-jbs-investors.JPG",
-   "date": "2026-12-15T11:00:01.000Z"
-  },
-  {
-   "id": "3269d483cc7c",
-   "cat": "monde",
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-   "date": "2026-12-15T10:24:52.000Z"
   }
  ],
  "ai": null
